@@ -1,0 +1,76 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class ControleDoJogador : MonoBehaviour
+{
+    [Header("Referências Gerais")]
+    private Rigidbody2D oRigidbody2D;
+    private Animator oAnimator;
+
+    [Header("Movimento do Jogador")]
+    [SerializeField] private float velocidadeJogador; // Esse [SerializeField] faz a variável poder ser acessada pelo inspector do Unity mesmo sendo privada
+    private Vector2 movimentoInput;
+    private Vector2 movimentoDirecao;
+
+    [Header("Controle do Ataque")]
+    [SerializeField] private float tempoMaxEntreAtaques;
+    private float tempoAtualEntreAtaques;
+    private bool podeAtacar;
+
+    private void Start()
+    {
+        oRigidbody2D = GetComponent<Rigidbody2D>();
+        oAnimator = GetComponent<Animator>();
+    }
+
+    private void Update()
+    {
+        RodarCronometroDosAtaques();
+        ReceberInputs();
+        TrocarAnimacoes();
+        EspelharJogador();
+        MovimentarJogador();
+    }
+
+    private void RodarCronometroDosAtaques(){
+        tempoAtualEntreAtaques -= Time.deltaTime;
+        if (tempoAtualEntreAtaques <= 0){
+            podeAtacar = true;
+            tempoAtualEntreAtaques = tempoMaxEntreAtaques;
+        }
+    }
+
+    private void ReceberInputs(){
+        movimentoInput = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")); // Armazena a direção que o Jogador quer seguir. O GetAxisRaw pega tanto as setinhas quanto o awsd
+    }
+
+    private void TrocarAnimacoes(){
+        if (movimentoInput.magnitude == 0) // A magnitude soma todos os valores de um vetor. No caso de um Vector2, soma o x e o y
+            oAnimator.SetTrigger("parado");
+        else if (movimentoInput.magnitude != 0)
+            oAnimator.SetTrigger("andando");
+        
+        if (Input.GetKeyDown(KeyCode.C) && podeAtacar){
+            oAnimator.SetTrigger("socando");
+            podeAtacar = false;
+        }
+        
+        if (Input.GetKeyDown(KeyCode.X) && podeAtacar){
+            oAnimator.SetTrigger("chutando");
+            podeAtacar = false;
+        }
+    }
+
+    private void EspelharJogador(){
+        if (movimentoInput.x == 1)
+            transform.localScale = new Vector3(1f, 1f, 1f);
+        else if (movimentoInput.x == -1)
+            transform.localScale = new Vector3(-1f, 1f, 1f);
+    }
+
+    private void MovimentarJogador(){
+        movimentoDirecao = movimentoInput.normalized; // Esse normalized é para normalizar o vetor (dhã?), se não fizer isso, o movimento diagonal vai ser maior que o vertical e o horizontal
+        oRigidbody2D.velocity = movimentoDirecao * velocidadeJogador;
+    }
+}
