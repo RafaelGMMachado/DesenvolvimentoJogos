@@ -579,6 +579,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inimigoVivo: 0
   vidaMaxima: 4
+  tempoParaSumir: 2
 --- !u!1 &722590460
 GameObject:
   m_ObjectHideFlags: 0
