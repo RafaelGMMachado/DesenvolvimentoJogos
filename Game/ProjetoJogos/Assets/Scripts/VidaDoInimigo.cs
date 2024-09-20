@@ -21,6 +21,7 @@ public class VidaDoInimigo : MonoBehaviour
     public void LevarDano(int danoRecebido){
         if(inimigoVivo){
             vidaAtual -= danoRecebido;
+            GetComponent<ControleDoInimigo>().RodarAnimacaoDeDano();
 
             if (vidaAtual <= 0){
                 Destroy(this.gameObject);

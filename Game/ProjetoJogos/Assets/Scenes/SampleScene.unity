@@ -945,6 +945,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   velocidadeJogador: 5
   tempoMaxEntreAtaques: 0.5
+  tempoMaxDano: 0.5
 --- !u!50 &1891770952
 Rigidbody2D:
   serializedVersion: 4

@@ -21,6 +21,7 @@ public class VidaDoJogador : MonoBehaviour
     public void LevarDano(int danoRecebido){
         if(jogadorVivo){
             vidaAtual -= danoRecebido;
+            GetComponent<ControleDoJogador>().RodarAnimacaoDeDano();
 
             if (vidaAtual <= 0){
                 jogadorVivo = false;
