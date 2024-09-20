@@ -18,19 +18,30 @@ public class ControleDoJogador : MonoBehaviour
     private float tempoAtualEntreAtaques;
     private bool podeAtacar;
 
+    [Header("Controle do Dano")]
+    [SerializeField] private float tempoMaxDano;
+    private float tempoAtualDano;
+    private bool levouDano;
+
     private void Start()
     {
         oRigidbody2D = GetComponent<Rigidbody2D>();
         oAnimator = GetComponent<Animator>();
+        tempoAtualDano = tempoMaxDano;
     }
 
     private void Update()
     {
         RodarCronometroDosAtaques();
-        ReceberInputs();
-        TrocarAnimacoes();
-        EspelharJogador();
-        MovimentarJogador();
+        
+        if (!levouDano){
+            ReceberInputs();
+            TrocarAnimacoes();
+            EspelharJogador();
+            MovimentarJogador();
+        }
+        else
+            RodarCronometroDoDano();
     }
 
     private void RodarCronometroDosAtaques(){
@@ -41,10 +52,18 @@ public class ControleDoJogador : MonoBehaviour
         }
     }
 
+    private void RodarCronometroDoDano(){
+        tempoAtualDano -= Time.deltaTime;
+        RodarAnimacaoDeDano();
+
+        if (tempoAtualDano <= 0){
+            levouDano = false;
+            tempoAtualDano = tempoMaxDano;
+        }
+    }
+
     private void ReceberInputs(){
         movimentoInput = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")); // Armazena a direção que o Jogador quer seguir. O GetAxisRaw pega tanto as setinhas quanto o awsd
-
-        
     }
 
     private void TrocarAnimacoes(){
@@ -74,5 +93,12 @@ public class ControleDoJogador : MonoBehaviour
     private void MovimentarJogador(){
         movimentoDirecao = movimentoInput.normalized; // Esse normalized é para normalizar o vetor (dhã?), se não fizer isso, o movimento diagonal vai ser maior que o vertical e o horizontal
         oRigidbody2D.velocity = movimentoDirecao * velocidadeJogador;
+    }
+
+    public void RodarAnimacaoDeDano(){
+        oAnimator.SetTrigger("levando-dano");
+        levouDano = true;
+
+        oRigidbody2D.velocity = Vector2.zero;
     }
 }
