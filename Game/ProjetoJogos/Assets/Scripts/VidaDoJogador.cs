@@ -16,6 +16,8 @@ public class VidaDoJogador : MonoBehaviour
     {
         jogadorVivo = true;
         vidaAtual = vidaMaxima;
+
+        UIManager.instance.AtualizarBarraDeVidaJogador(vidaMaxima, vidaAtual);
     }
 
     public void GanharVida(int vidaGanha){
@@ -23,12 +25,16 @@ public class VidaDoJogador : MonoBehaviour
             vidaAtual += vidaGanha;
         else
             vidaAtual = vidaMaxima;
+
+        UIManager.instance.AtualizarBarraDeVidaJogador(vidaMaxima, vidaAtual);
     }
 
     public void LevarDano(int danoRecebido){
         if(jogadorVivo){
             vidaAtual -= danoRecebido;
+            
             GetComponent<ControleDoJogador>().RodarAnimacaoDeDano();
+            UIManager.instance.AtualizarBarraDeVidaJogador(vidaMaxima, vidaAtual);
 
             if (vidaAtual <= 0){
                 jogadorVivo = false;
