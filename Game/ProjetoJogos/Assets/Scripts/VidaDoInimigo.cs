@@ -8,6 +8,9 @@ public class VidaDoInimigo : MonoBehaviour
     [Header("Verificações")]
     public bool inimigoVivo;
 
+    [Header("Parâmetros")]
+    [SerializeField] private string inimigoNome;
+
     [Header("Controle da Vida")]
     [SerializeField] private int vidaMaxima;
     private int vidaAtual;
@@ -27,11 +30,14 @@ public class VidaDoInimigo : MonoBehaviour
         if(inimigoVivo){
             vidaAtual -= danoRecebido;
             GetComponent<ControleDoInimigo>().RodarAnimacaoDeDano();
+            UIManager.instance.AtualizarBarraDeVidaInimigo(vidaMaxima, vidaAtual, inimigoNome);
 
             if (vidaAtual <= 0){
                 inimigoVivo = false;
                 GetComponent<ControleDoInimigo>().RodarAnimacaoDeDerrota();
                 SpawnarComida();
+                UIManager.instance.DesativarPainelInimigo();
+
                 Destroy(this.gameObject, tempoParaSumir); // Destroi o objeto apenas depois do tempo especificado.
             }
         }
