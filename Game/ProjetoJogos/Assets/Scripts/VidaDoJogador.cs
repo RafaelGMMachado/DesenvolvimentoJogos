@@ -18,6 +18,13 @@ public class VidaDoJogador : MonoBehaviour
         vidaAtual = vidaMaxima;
     }
 
+    public void GanharVida(int vidaGanha){
+        if (vidaAtual + vidaGanha <= vidaMaxima)
+            vidaAtual += vidaGanha;
+        else
+            vidaAtual = vidaMaxima;
+    }
+
     public void LevarDano(int danoRecebido){
         if(jogadorVivo){
             vidaAtual -= danoRecebido;

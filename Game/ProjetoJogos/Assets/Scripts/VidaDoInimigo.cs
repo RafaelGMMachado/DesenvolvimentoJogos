@@ -13,6 +13,10 @@ public class VidaDoInimigo : MonoBehaviour
     private int vidaAtual;
     [SerializeField] private float tempoParaSumir;
 
+    [Header("Controle de Drop")]
+    [SerializeField] private int comidasChanceDrop;
+    [SerializeField] private GameObject[] comidasDropaveis;
+
     private void Start()
     {
         inimigoVivo = true;
@@ -27,8 +31,18 @@ public class VidaDoInimigo : MonoBehaviour
             if (vidaAtual <= 0){
                 inimigoVivo = false;
                 GetComponent<ControleDoInimigo>().RodarAnimacaoDeDerrota();
+                SpawnarComida();
                 Destroy(this.gameObject, tempoParaSumir); // Destroi o objeto apenas depois do tempo especificado.
             }
+        }
+    }
+
+    private void SpawnarComida(){
+        int numeroAleatorio = Random.Range(0, 101);
+
+        if (numeroAleatorio <= comidasChanceDrop){
+            GameObject comidaSpawnada = comidasDropaveis[Random.Range(0, comidasDropaveis.Length)];
+            Instantiate(comidaSpawnada, transform.position, transform.rotation);
         }
     }
 }
