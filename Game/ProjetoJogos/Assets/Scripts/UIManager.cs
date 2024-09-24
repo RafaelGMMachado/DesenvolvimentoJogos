@@ -7,6 +7,11 @@ using TMPro;
 public class UIManager : MonoBehaviour
 {
     public static UIManager instance;
+    
+    [Header("UI do Jogador")]
+    [SerializeField] private Slider jogadorBarraVida;
+
+    [Header("UI do Inimigo")]
     [SerializeField] private GameObject inimigoPainel;
     [SerializeField] private Slider inimigoBarraVida;
     [SerializeField] private TMP_Text inimigoTextoNome;
@@ -18,6 +23,11 @@ public class UIManager : MonoBehaviour
     private void Start()
     {
         DesativarPainelInimigo();
+    }
+
+    public void AtualizarBarraDeVidaJogador(int vidaMaxima, int vidaAtual){
+        jogadorBarraVida.maxValue = vidaMaxima;
+        jogadorBarraVida.value = vidaAtual;
     }
 
     public void AtivarPainelInimigo(){
