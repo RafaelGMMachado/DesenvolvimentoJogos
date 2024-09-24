@@ -536,7 +536,7 @@ Transform:
   m_GameObject: {fileID: 707101916}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.6897489, y: -0.3179296, z: -0.008816593}
+  m_LocalPosition: {x: 4.84, y: -0.29, z: -0.008816593}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -580,6 +580,11 @@ MonoBehaviour:
   inimigoVivo: 0
   vidaMaxima: 4
   tempoParaSumir: 2
+  comidasChanceDrop: 25
+  comidasDropaveis:
+  - {fileID: 8184209640884044927, guid: e493d1eef6494834b9135f04c5990f6f, type: 3}
+  - {fileID: 8936385718776040441, guid: a5d0b526f4fecf74398b98b23dcc74a3, type: 3}
+  - {fileID: 997414002121932345, guid: a9f3da43c314d804184a4afbc781eb04, type: 3}
 --- !u!1 &722590460
 GameObject:
   m_ObjectHideFlags: 0

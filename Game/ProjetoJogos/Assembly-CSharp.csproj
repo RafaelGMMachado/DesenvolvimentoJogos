@@ -66,6 +66,7 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\Golpes.cs" />
     <Compile Include="Assets\Scripts\VidaDoInimigo.cs" />
+    <Compile Include="Assets\Scripts\Comida.cs" />
     <Compile Include="Assets\Scripts\VidaDoJogador.cs" />
     <Compile Include="Assets\Scripts\ControleDoInimigo.cs" />
     <Compile Include="Assets\Scripts\ControleDoJogador.cs" />
