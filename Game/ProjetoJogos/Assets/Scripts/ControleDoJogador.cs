@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -13,6 +14,12 @@ public class ControleDoJogador : MonoBehaviour
     [SerializeField] private float velocidadeJogador; // Esse [SerializeField] faz a variável poder ser acessada pelo inspector do Unity mesmo sendo privada
     private Vector2 movimentoInput;
     private Vector2 movimentoDirecao;
+
+    [Header("Limites da Movimentação")]
+    [SerializeField] private float xMin;
+    [SerializeField] private float xMax;
+    [SerializeField] private float yMin;
+    [SerializeField] private float yMax;
 
     [Header("Controle do Ataque")]
     [SerializeField] private float tempoMaxEntreAtaques;
@@ -99,6 +106,9 @@ public class ControleDoJogador : MonoBehaviour
     private void MovimentarJogador(){
         movimentoDirecao = movimentoInput.normalized; // Esse normalized é para normalizar o vetor (dhã?), se não fizer isso, o movimento diagonal vai ser maior que o vertical e o horizontal
         oRigidbody2D.velocity = movimentoDirecao * velocidadeJogador;
+
+        oRigidbody2D.position = new Vector2(Mathf.Clamp(oRigidbody2D.position.x, xMin, xMax), oRigidbody2D.position.y); // Limita a posição horizontal do jogador. O Clamp serve para limitar.
+        oRigidbody2D.position = new Vector2(oRigidbody2D.position.x, Mathf.Clamp(oRigidbody2D.position.y, yMin, yMax)); // Limita a posição vertical do jogador.
     }
 
     public void RodarAnimacaoDeDano(){
