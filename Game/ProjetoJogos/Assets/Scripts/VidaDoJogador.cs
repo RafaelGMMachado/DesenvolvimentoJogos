@@ -8,6 +8,9 @@ public class VidaDoJogador : MonoBehaviour
     [Header("Verificações")]
     public bool jogadorVivo;
 
+    [Header("Tempo para Game Over")]
+    [SerializeField] private float tempoGameOver;
+
     [Header("Controle da Vida")]
     [SerializeField] private int vidaMaxima;
     private int vidaAtual;
@@ -38,8 +41,14 @@ public class VidaDoJogador : MonoBehaviour
 
             if (vidaAtual <= 0){
                 jogadorVivo = false;
-                Debug.Log("Game Over");
+                GetComponent<ControleDoJogador>().RodarAnimacaoDeDerrota();
+                StartCoroutine(AtivarGameOver());
             }
         }
+    }
+
+    private IEnumerator AtivarGameOver(){
+        yield return new WaitForSeconds(tempoGameOver);
+        UIManager.instance.AtivarPainelGameOver();
     }
 }

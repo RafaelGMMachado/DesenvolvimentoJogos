@@ -7,6 +7,9 @@ using TMPro;
 public class UIManager : MonoBehaviour
 {
     public static UIManager instance;
+
+    [Header("UI do Game Over")]
+    [SerializeField] private GameObject gameOverPainel;
     
     [Header("UI do Jogador")]
     [SerializeField] private Slider jogadorBarraVida;
@@ -44,5 +47,9 @@ public class UIManager : MonoBehaviour
         inimigoTextoNome.text = nomeInimigo;
 
         AtivarPainelInimigo();
+    }
+
+    public void AtivarPainelGameOver(){
+        gameOverPainel.SetActive(true);
     }
 }

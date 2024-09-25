@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Analytics;
 
 public class ControleDoJogador : MonoBehaviour
 {
@@ -32,16 +33,21 @@ public class ControleDoJogador : MonoBehaviour
 
     private void Update()
     {
-        RodarCronometroDosAtaques();
-        
-        if (!levouDano){
-            ReceberInputs();
-            TrocarAnimacoes();
-            EspelharJogador();
-            MovimentarJogador();
+        if (GetComponent<VidaDoJogador>().jogadorVivo)
+        {
+            RodarCronometroDosAtaques();
+            
+            if (!levouDano){
+                ReceberInputs();
+                TrocarAnimacoes();
+                EspelharJogador();
+                MovimentarJogador();
+            }
+            else
+                RodarCronometroDoDano();
         }
         else
-            RodarCronometroDoDano();
+            RodarAnimacaoDeDerrota();
     }
 
     private void RodarCronometroDosAtaques(){
@@ -100,5 +106,9 @@ public class ControleDoJogador : MonoBehaviour
         levouDano = true;
 
         oRigidbody2D.velocity = Vector2.zero;
+    }
+
+    public void RodarAnimacaoDeDerrota(){
+        oAnimator.Play("jogador-derrotado");
     }
 }
