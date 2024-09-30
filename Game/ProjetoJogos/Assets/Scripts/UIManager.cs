@@ -8,6 +8,8 @@ public class UIManager : MonoBehaviour
 {
     public static UIManager instance;
 
+    [SerializeField] private Animator oAnimatorTransicao;
+
     [Header("UI do Game Over")]
     [SerializeField] private GameObject gameOverPainel;
     
@@ -26,8 +28,17 @@ public class UIManager : MonoBehaviour
     private void Start()
     {
         DesativarPainelInimigo();
+        ClarearImagemDeTransicao();
     }
 
+    private void ClarearImagemDeTransicao(){
+        oAnimatorTransicao.Play("imagem-de-transicao-clareando");
+    }
+    
+    public void EscurecerImagemDeTransicao(){
+        oAnimatorTransicao.Play("imagem-de-transicao-escurecendo");
+    }
+    
     public void AtualizarBarraDeVidaJogador(int vidaMaxima, int vidaAtual){
         jogadorBarraVida.maxValue = vidaMaxima;
         jogadorBarraVida.value = vidaAtual;
