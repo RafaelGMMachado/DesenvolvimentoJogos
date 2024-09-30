@@ -38,6 +38,7 @@ public class VidaDoJogador : MonoBehaviour
             
             GetComponent<ControleDoJogador>().RodarAnimacaoDeDano();
             UIManager.instance.AtualizarBarraDeVidaJogador(vidaMaxima, vidaAtual);
+            SoundManager.instance.danoJogador.Play();
 
             if (vidaAtual <= 0){
                 jogadorVivo = false;

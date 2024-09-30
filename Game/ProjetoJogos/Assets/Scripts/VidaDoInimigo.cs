@@ -31,6 +31,7 @@ public class VidaDoInimigo : MonoBehaviour
             vidaAtual -= danoRecebido;
             GetComponent<ControleDoInimigo>().RodarAnimacaoDeDano();
             UIManager.instance.AtualizarBarraDeVidaInimigo(vidaMaxima, vidaAtual, inimigoNome);
+            SoundManager.instance.danoInimigo.Play();
 
             if (vidaAtual <= 0){
                 inimigoVivo = false;

@@ -88,11 +88,13 @@ public class ControleDoJogador : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.C) && podeAtacar){
             oAnimator.SetTrigger("socando");
             podeAtacar = false;
+            SoundManager.instance.impactoSoco.Play();
         }
         
         if (Input.GetKeyDown(KeyCode.X) && podeAtacar){
             oAnimator.SetTrigger("chutando");
             podeAtacar = false;
+            SoundManager.instance.impactoChute.Play();
         }
     }
 
