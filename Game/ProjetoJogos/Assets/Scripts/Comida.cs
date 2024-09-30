@@ -9,6 +9,7 @@ public class Comida : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other){
         if (other.gameObject.GetComponent<VidaDoJogador>() != null){
             other.gameObject.GetComponent<VidaDoJogador>().GanharVida(vidaRecuperada);
+            SoundManager.instance.pegarComida.Play();
             Destroy(this.gameObject);
         }
     }
