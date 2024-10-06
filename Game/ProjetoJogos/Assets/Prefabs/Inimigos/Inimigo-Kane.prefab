@@ -130,7 +130,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inimigoVivo: 0
   inimigoNome: Kane
-  vidaMaxima: 5
+  vidaMaxima: 8
   tempoParaSumir: 2
   comidasChanceDrop: 25
   comidasDropaveis:
