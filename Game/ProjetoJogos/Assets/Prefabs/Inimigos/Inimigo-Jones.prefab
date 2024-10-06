@@ -163,7 +163,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inimigoVivo: 0
   inimigoNome: Jones
-  vidaMaxima: 3
+  vidaMaxima: 4
   tempoParaSumir: 2
   comidasChanceDrop: 25
   comidasDropaveis:
