@@ -1,6 +1,8 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Analytics;
 
 public class ControleDoJogador : MonoBehaviour
 {
@@ -13,24 +15,46 @@ public class ControleDoJogador : MonoBehaviour
     private Vector2 movimentoInput;
     private Vector2 movimentoDirecao;
 
+    [Header("Limites da Movimentação")]
+    [SerializeField] private float xMin;
+    [SerializeField] private float xMax;
+    [SerializeField] private float yMin;
+    [SerializeField] private float yMax;
+
     [Header("Controle do Ataque")]
     [SerializeField] private float tempoMaxEntreAtaques;
     private float tempoAtualEntreAtaques;
     private bool podeAtacar;
 
+    [Header("Controle do Dano")]
+    [SerializeField] private float tempoMaxDano;
+    private float tempoAtualDano;
+    private bool levouDano;
+
     private void Start()
     {
         oRigidbody2D = GetComponent<Rigidbody2D>();
         oAnimator = GetComponent<Animator>();
+        tempoAtualDano = tempoMaxDano;
     }
 
     private void Update()
     {
-        RodarCronometroDosAtaques();
-        ReceberInputs();
-        TrocarAnimacoes();
-        EspelharJogador();
-        MovimentarJogador();
+        if (GetComponent<VidaDoJogador>().jogadorVivo)
+        {
+            RodarCronometroDosAtaques();
+            
+            if (!levouDano){
+                ReceberInputs();
+                TrocarAnimacoes();
+                EspelharJogador();
+                MovimentarJogador();
+            }
+            else
+                RodarCronometroDoDano();
+        }
+        else
+            RodarAnimacaoDeDerrota();
     }
 
     private void RodarCronometroDosAtaques(){
@@ -38,6 +62,16 @@ public class ControleDoJogador : MonoBehaviour
         if (tempoAtualEntreAtaques <= 0){
             podeAtacar = true;
             tempoAtualEntreAtaques = tempoMaxEntreAtaques;
+        }
+    }
+
+    private void RodarCronometroDoDano(){
+        tempoAtualDano -= Time.deltaTime;
+        RodarAnimacaoDeDano();
+
+        if (tempoAtualDano <= 0){
+            levouDano = false;
+            tempoAtualDano = tempoMaxDano;
         }
     }
 
@@ -54,11 +88,13 @@ public class ControleDoJogador : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.C) && podeAtacar){
             oAnimator.SetTrigger("socando");
             podeAtacar = false;
+            SoundManager.instance.impactoSoco.Play();
         }
         
         if (Input.GetKeyDown(KeyCode.X) && podeAtacar){
             oAnimator.SetTrigger("chutando");
             podeAtacar = false;
+            SoundManager.instance.impactoChute.Play();
         }
     }
 
@@ -72,5 +108,19 @@ public class ControleDoJogador : MonoBehaviour
     private void MovimentarJogador(){
         movimentoDirecao = movimentoInput.normalized; // Esse normalized é para normalizar o vetor (dhã?), se não fizer isso, o movimento diagonal vai ser maior que o vertical e o horizontal
         oRigidbody2D.velocity = movimentoDirecao * velocidadeJogador;
+
+        oRigidbody2D.position = new Vector2(Mathf.Clamp(oRigidbody2D.position.x, xMin, xMax), oRigidbody2D.position.y); // Limita a posição horizontal do jogador. O Clamp serve para limitar.
+        oRigidbody2D.position = new Vector2(oRigidbody2D.position.x, Mathf.Clamp(oRigidbody2D.position.y, yMin, yMax)); // Limita a posição vertical do jogador.
+    }
+
+    public void RodarAnimacaoDeDano(){
+        oAnimator.SetTrigger("levando-dano");
+        levouDano = true;
+
+        oRigidbody2D.velocity = Vector2.zero;
+    }
+
+    public void RodarAnimacaoDeDerrota(){
+        oAnimator.Play("jogador-derrotado");
     }
 }
