@@ -216,7 +216,7 @@ MonoBehaviour:
   inimigoNome: Bill
   vidaMaxima: 6
   tempoParaSumir: 2
-  comidasChanceDrop: 25
+  comidasChanceDrop: 15
   comidasDropaveis:
   - {fileID: 8184209640884044927, guid: e493d1eef6494834b9135f04c5990f6f, type: 3}
   - {fileID: 8936385718776040441, guid: a5d0b526f4fecf74398b98b23dcc74a3, type: 3}
