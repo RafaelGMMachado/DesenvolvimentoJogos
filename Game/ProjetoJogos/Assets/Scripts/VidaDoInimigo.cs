@@ -47,9 +47,12 @@ public class VidaDoInimigo : MonoBehaviour
     private void SpawnarComida(){
         int numeroAleatorio = Random.Range(0, 101);
 
-        if (numeroAleatorio <= comidasChanceDrop){
+        if (ControleDeDrop.instance.GetDropsVaziosAtual() >= ControleDeDrop.instance.GetDropsVaziosMax() || numeroAleatorio <= comidasChanceDrop){
             GameObject comidaSpawnada = comidasDropaveis[Random.Range(0, comidasDropaveis.Length)];
             Instantiate(comidaSpawnada, transform.position, transform.rotation);
+            ControleDeDrop.instance.ResetDropsVaziosAtual();
         }
+        else
+            ControleDeDrop.instance.IncrementDropsVaziosAtual();
     }
 }
