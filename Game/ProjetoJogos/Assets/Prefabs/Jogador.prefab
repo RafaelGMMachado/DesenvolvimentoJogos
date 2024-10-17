@@ -345,6 +345,7 @@ GameObject:
   - component: {fileID: 946708022004144221}
   - component: {fileID: 6052647147288012757}
   - component: {fileID: 745374008233978768}
+  - component: {fileID: 5331431422737864702}
   m_Layer: 0
   m_Name: Jogador
   m_TagString: Untagged
@@ -464,7 +465,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   jogadorVivo: 0
   tempoGameOver: 1.8
-  vidaMaxima: 10
+  vidaMaxima: 20
 --- !u!95 &745374008233978768
 Animator:
   serializedVersion: 5
@@ -486,3 +487,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5331431422737864702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8324163583673734014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e8ef4e00a08bbb48abe547a046ca0d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dropsVaziosMax: 3
