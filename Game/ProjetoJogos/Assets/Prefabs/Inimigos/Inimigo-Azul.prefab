@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 1027974628591955580}
   - component: {fileID: 4951059404718337405}
   m_Layer: 0
-  m_Name: Inimigo-Kane
+  m_Name: Inimigo-Azul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -112,8 +112,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0137f09ca41d154d8269ab581d27555, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidadeInimigo: 1.9
-  tempoMaxEntreAtaques: 2
+  velocidadeInimigo: 3
+  tempoMaxEntreAtaques: 1
   distanciaParaAtacar: 2
   quantAtaquesInimigo: 2
 --- !u!114 &1027974628591955580
@@ -130,9 +130,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inimigoVivo: 0
   inimigoNome: Kane
-  vidaMaxima: 8
+  vidaMaxima: 3
   tempoParaSumir: 2
-  comidasChanceDrop: 25
+  comidasChanceDrop: 5
   comidasDropaveis:
   - {fileID: 8184209640884044927, guid: e493d1eef6494834b9135f04c5990f6f, type: 3}
   - {fileID: 8936385718776040441, guid: a5d0b526f4fecf74398b98b23dcc74a3, type: 3}
@@ -147,7 +147,7 @@ Animator:
   m_GameObject: {fileID: 3525546173898373776}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: bdde95bc140d1d149970218b5f0dc4a8, type: 2}
+  m_Controller: {fileID: 9100000, guid: c32765b7e72c20d4c8fe8e8cba3e7b51, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -231,7 +231,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: d0a37468c27975047a35e7502acb480f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6446c53a62cec8545b5ce184e5dbe056, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -423,7 +423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10bd1bd67afc14e458a65185db034d91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  danoDoGolpe: 2
+  danoDoGolpe: 1
 --- !u!1 &6248380321462420968
 GameObject:
   m_ObjectHideFlags: 0

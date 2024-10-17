@@ -25,6 +25,7 @@ public class PainelGameOver : MonoBehaviour
 
     private void ReiniciarPartida(){
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        SoundManager.instance.TocarMusicaDeFundo();
     }
 
     private void VoltarAoMenu(){
