@@ -23,7 +23,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 7e06e8d51472f79458ea02bd76044734, type: 2}
+  m_Motion: {fileID: 7400000, guid: abb9381761cb05d40b6ecb8348e5ee5f, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -127,7 +127,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: a9ffe6e0616983b4dbb51efe776c2ab2, type: 2}
+  m_Motion: {fileID: 7400000, guid: 0c7e964b3b83cd542bb6fd142cce54d5, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -230,7 +230,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: cf7a2698ccaf80f429d9b2d7bfef6860, type: 2}
+  m_Motion: {fileID: 7400000, guid: eb427331c099383468ec7cd481b9ce8e, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -267,7 +267,7 @@ AnimatorController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Inimigo-Bill
+  m_Name: Inimigo-Verde
   serializedVersion: 5
   m_AnimatorParameters:
   - m_Name: andando
@@ -373,7 +373,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: b063385d023fd6549bbd3b0570725d8b, type: 2}
+  m_Motion: {fileID: 7400000, guid: 818158381018fd14483fece1320845f5, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -449,7 +449,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 3e1f99c263c254440a49f33b3cb2aaff, type: 2}
+  m_Motion: {fileID: 7400000, guid: 0ebf76c2c9502da428ffb00fcc042552, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -577,7 +577,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: a0cf2114d3d0de447a63210a6032f456, type: 2}
+  m_Motion: {fileID: 7400000, guid: de56b95ceeb664743a639116702b1bda, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
