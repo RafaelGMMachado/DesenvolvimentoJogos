@@ -464,7 +464,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   jogadorVivo: 0
   tempoGameOver: 1.8
-  vidaMaxima: 10
+  vidaMaxima: 20
 --- !u!95 &745374008233978768
 Animator:
   serializedVersion: 5

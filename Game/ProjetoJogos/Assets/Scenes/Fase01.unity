@@ -122,6 +122,63 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &38081862
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2708991501179141841, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_Name
+      value: Inimigo-Verde
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.89
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.74
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.008816593
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696945356886813422, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 82a29f6ca864ce747ac786d7792d9197, type: 3}
 --- !u!1 &93247083 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3072785436702573619, guid: ae86abe8eaf4bcd4fa632a4599e154b2, type: 3}
@@ -189,6 +246,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1697107800990033193, guid: 5990156f66266bb489a1761110b740df, type: 3}
   m_PrefabInstance: {fileID: 214057092}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &217461518
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1825774364755149543, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_Name
+      value: Inimigo-Vermelho
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.008816593
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931488529711174465, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7e6465b1d4286ac46bc02d61578b12d6, type: 3}
 --- !u!1 &428289571
 GameObject:
   m_ObjectHideFlags: 0
@@ -20484,6 +20598,63 @@ Transform:
   - {fileID: 1152696380}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1721619409
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.09
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.008816593
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038378516339795, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3525546173898373776, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
+      propertyPath: m_Name
+      value: Inimigo-Azul
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 57387836cc93e1a4f8ac8e1d0377aa6a, type: 3}
 --- !u!1001 &1766384012
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21283,3 +21454,6 @@ SceneRoots:
   - {fileID: 8338479260080411925}
   - {fileID: 2572896468626666704}
   - {fileID: 428289572}
+  - {fileID: 38081862}
+  - {fileID: 1721619409}
+  - {fileID: 217461518}

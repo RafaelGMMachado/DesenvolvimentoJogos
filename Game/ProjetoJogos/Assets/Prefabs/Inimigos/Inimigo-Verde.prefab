@@ -48,7 +48,7 @@ GameObject:
   - component: {fileID: 1625561589908771143}
   - component: {fileID: 8378617038525682722}
   m_Layer: 0
-  m_Name: Inimigo-Jones
+  m_Name: Inimigo-Verde
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -145,8 +145,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0137f09ca41d154d8269ab581d27555, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidadeInimigo: 1.7
-  tempoMaxEntreAtaques: 2
+  velocidadeInimigo: 1
+  tempoMaxEntreAtaques: 2.5
   distanciaParaAtacar: 2
   quantAtaquesInimigo: 2
 --- !u!114 &1625561589908771143
@@ -163,7 +163,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   inimigoVivo: 0
   inimigoNome: Jones
-  vidaMaxima: 4
+  vidaMaxima: 9
   tempoParaSumir: 2
   comidasChanceDrop: 25
   comidasDropaveis:
@@ -180,7 +180,7 @@ Animator:
   m_GameObject: {fileID: 2708991501179141841}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: bdde95bc140d1d149970218b5f0dc4a8, type: 2}
+  m_Controller: {fileID: 9100000, guid: 53b75f72bc80f0d4390a8962f778379b, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -264,7 +264,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: d0a37468c27975047a35e7502acb480f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e0d709b4971358a41ad4c25aa05b34f8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -365,7 +365,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10bd1bd67afc14e458a65185db034d91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  danoDoGolpe: 1
+  danoDoGolpe: 3
 --- !u!1 &7892129337347137295
 GameObject:
   m_ObjectHideFlags: 0
@@ -488,4 +488,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10bd1bd67afc14e458a65185db034d91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  danoDoGolpe: 2
+  danoDoGolpe: 4
