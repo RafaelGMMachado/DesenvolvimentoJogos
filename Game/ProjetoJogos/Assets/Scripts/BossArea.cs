@@ -46,7 +46,7 @@ public class BossArea : MonoBehaviour
         if (!updateRodado)
             ActivateHandler();
         if (rodadaAtual <= maxRodadas && spawnLiberado && inimigosSpawnados < inimigosRodada1.Length)
-            SpawnarInimigos();
+            StartCoroutine(SpawnarInimigos());
     }
 
     private void ActivateHandler(){
@@ -76,7 +76,8 @@ public class BossArea : MonoBehaviour
             repelindo = false;
     }
 
-    private void SpawnarInimigos(){
+    private IEnumerator SpawnarInimigos(){
+        spawnLiberado = false;
         var inimigosParaSpawnar = rodadaAtual%2 == 0 ? inimigosRodada1 : inimigosRodada2;
 
         foreach (Transform ponto in pontosDeSpawn){
@@ -85,6 +86,7 @@ public class BossArea : MonoBehaviour
 
             inimigoAtual += 1;
             inimigosSpawnados += 1;
+            yield return new WaitForSeconds(5);
         }
         rodadaAtual += 1;
     }
