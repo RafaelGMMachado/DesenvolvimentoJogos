@@ -96,8 +96,11 @@ public class BossVida : MonoBehaviour
         }
         else if (hpAtual >= hpMaximo){
             hpAtual = hpMaximo;
-            bossControles.TerminarRecuperacao();
-            bossArea.DesativarBarreira();
+            ControleDoInimigo[] inimigosNaFase = FindObjectsOfType<ControleDoInimigo>();
+            if (inimigosNaFase.Length == 0){
+                bossControles.TerminarRecuperacao();
+                bossArea.DesativarBarreira();
+            }
         }
     }
 }
