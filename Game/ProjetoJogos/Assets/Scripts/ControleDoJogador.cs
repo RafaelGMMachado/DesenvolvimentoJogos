@@ -123,4 +123,8 @@ public class ControleDoJogador : MonoBehaviour
     public void RodarAnimacaoDeDerrota(){
         oAnimator.Play("jogador-derrotado");
     }
+
+    public void UpdateXMax(float xMax){
+        this.xMax = xMax;
+    }
 }
