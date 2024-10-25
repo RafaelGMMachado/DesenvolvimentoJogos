@@ -14,6 +14,7 @@ public class ControleDoJogador : MonoBehaviour
     [SerializeField] private float velocidadeJogador; // Esse [SerializeField] faz a variável poder ser acessada pelo inspector do Unity mesmo sendo privada
     private Vector2 movimentoInput;
     private Vector2 movimentoDirecao;
+    public bool podeMovimentar;
 
     [Header("Limites da Movimentação")]
     [SerializeField] private float xMin;
@@ -36,6 +37,7 @@ public class ControleDoJogador : MonoBehaviour
         oRigidbody2D = GetComponent<Rigidbody2D>();
         oAnimator = GetComponent<Animator>();
         tempoAtualDano = tempoMaxDano;
+        podeMovimentar = true;
     }
 
     private void Update()
@@ -44,14 +46,14 @@ public class ControleDoJogador : MonoBehaviour
         {
             RodarCronometroDosAtaques();
             
-            if (!levouDano){
+            if (levouDano)
+                RodarCronometroDoDano();
+            else if (podeMovimentar){
                 ReceberInputs();
                 TrocarAnimacoes();
                 EspelharJogador();
                 MovimentarJogador();
             }
-            else
-                RodarCronometroDoDano();
         }
         else
             RodarAnimacaoDeDerrota();

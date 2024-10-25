@@ -14,8 +14,13 @@ public class Golpes : MonoBehaviour
         else if(other.gameObject.GetComponent<VidaDoInimigo>() != null){ // Se o objeto que recebeu uma colisão tiver o componente de vida do inimigo
             other.gameObject.GetComponent<VidaDoInimigo>().LevarDano(danoDoGolpe);
         }
+
         else if(other.gameObject.GetComponent<BossVida>() != null){ // Se o objeto que recebeu uma colisão tiver o componente de vida do boss
             other.gameObject.GetComponent<BossVida>().LevarDano(danoDoGolpe);
+        }
+
+        else if(other.gameObject.GetComponent<ControleDoInimigoTutorial>() != null){ // Se o objeto que recebeu uma colisão tiver o componente do inimigo do tutorial
+            other.gameObject.GetComponent<ControleDoInimigoTutorial>().LevarDano(danoDoGolpe);
         }
     }
 }
