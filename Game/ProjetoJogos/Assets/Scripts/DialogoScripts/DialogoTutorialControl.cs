@@ -1,16 +1,79 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.XR;
 
 public class DialogoTutorialControl : DialogoControl
 {
-    void Start()
+
+    private bool pressionouCima;
+    private bool pressionouBaixo;
+    private bool pressionouLadoEsquerdo;
+    private bool pressionouLadoDireito;
+    private bool pressionouSocar;
+    private bool pressionouChutar;
+
+    private void Start()
     {
         Iniciar();
+
+        StartCoroutine(MostrarDialogoComEspera(3));
+        BloquearMovimentoJogador();
     }
 
-    void Update()
+    private void Update()
     {
-        PassarDialogoAoClicarE();
+        if (parteDiaologo == 1){
+            PassarDialogoAoClicarE(0, 2);
+            dialogos[dialogoAtual].SetActive(true);
+        }
+        else if(parteDiaologo == 2)
+            TutorialAndar();
+        else if(parteDiaologo == 3)
+            TutorialSocar();
+        else if(parteDiaologo == 4)
+            EsperarDerrotarInimigos();
+        else if(parteDiaologo == 5)
+            PassarDialogoAoClicarE(5, dialogoQuant);
     }
-}
+
+    private void EsperarDerrotarInimigos(){
+        ControleDoInimigoTutorial[] inimigosNaFase = FindObjectsOfType<ControleDoInimigoTutorial>();
+
+        if (inimigosNaFase.Length == 0){
+            PassarDialogo();
+            parteDiaologo ++;
+        }   
+    }
+
+    private void TutorialSocar(){
+        if (Input.GetKeyUp(KeyCode.C))
+            pressionouSocar = true;
+        if (Input.GetKeyDown(KeyCode.X))
+            pressionouChutar = true;
+
+        if (pressionouSocar && pressionouChutar){
+            PassarDialogo();
+            parteDiaologo ++;
+        }
+    }
+
+    private void TutorialAndar(){
+        VerificarInputsAndar();
+        if (pressionouCima && pressionouBaixo && pressionouLadoEsquerdo && pressionouLadoDireito){
+            PassarDialogo();
+            parteDiaologo ++;
+        }
+    }
+
+    private void VerificarInputsAndar(){
+        if (Input.GetKeyUp(KeyCode.UpArrow))
+            pressionouCima = true;
+        if (Input.GetKeyDown(KeyCode.DownArrow))
+            pressionouBaixo = true;
+        if (Input.GetKeyDown(KeyCode.LeftArrow))
+            pressionouLadoEsquerdo = true;
+        if (Input.GetKeyDown(KeyCode.RightArrow))
+            pressionouLadoDireito = true;
+    }
+}       
