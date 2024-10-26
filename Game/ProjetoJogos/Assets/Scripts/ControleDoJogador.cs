@@ -107,6 +107,16 @@ public class ControleDoJogador : MonoBehaviour
             transform.localScale = new Vector3(-1f, 1f, 1f);
     }
 
+    public void EspelharJogador(Vector2 vector){
+        var diferenca = Math.Abs(vector.x) - Math.Abs(transform.position.x);
+        diferenca /= Math.Abs(diferenca); // Vai ser 1 ou -1 
+        
+        if (diferenca == 1)
+            transform.localScale = new Vector3(1f, 1f, 1f);
+        else
+            transform.localScale = new Vector3(-1f, 1f, 1f);
+    }
+
     private void MovimentarJogador(){
         movimentoDirecao = movimentoInput.normalized; // Esse normalized é para normalizar o vetor (dhã?), se não fizer isso, o movimento diagonal vai ser maior que o vertical e o horizontal
         oRigidbody2D.velocity = movimentoDirecao * velocidadeJogador;
