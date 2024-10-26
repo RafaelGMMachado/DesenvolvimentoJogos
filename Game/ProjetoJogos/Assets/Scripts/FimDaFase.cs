@@ -11,7 +11,7 @@ public class FimDaFase : MonoBehaviour
     
     [SerializeField] private string nomeProxFase;
 
-    private IEnumerator EscurecerTela(){
+    public IEnumerator EscurecerTela(){
         yield return new WaitForSeconds(tempoParaEscurecer);
         UIManager.instance.EscurecerImagemDeTransicao();
 

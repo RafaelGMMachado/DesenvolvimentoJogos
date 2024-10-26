@@ -21076,6 +21076,7 @@ GameObject:
   - component: {fileID: 1321724694}
   - component: {fileID: 1321724693}
   - component: {fileID: 1321724695}
+  - component: {fileID: 1321724696}
   m_Layer: 5
   m_Name: PaineisDeDialogo
   m_TagString: Untagged
@@ -21167,6 +21168,21 @@ MonoBehaviour:
   - {fileID: 808099222}
   - {fileID: 1426245610}
   - {fileID: 236827525}
+--- !u!114 &1321724696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1321724691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04a642d5ec017e9408cbc4f02a11ccb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tempoParaEscurecer: 1
+  tempoParaCarregarNovaFase: 2
+  nomeProxFase: Fase01
 --- !u!224 &1370109812 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8105988899898566097, guid: dec14ff4a10afbf4d8cfcb89d877ea93, type: 3}

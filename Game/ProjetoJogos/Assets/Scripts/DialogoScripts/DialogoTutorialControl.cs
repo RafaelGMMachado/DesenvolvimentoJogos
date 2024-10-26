@@ -18,7 +18,6 @@ public class DialogoTutorialControl : DialogoControl
     [Header("Último Diálogo")]
     private bool cutscene1Rodada;
     private Vector3 posicaoCutscene1;
-    private bool cutscene2Rodada;
     private Vector3 posicaoCutscene2;
 
     private void Start()
@@ -49,12 +48,19 @@ public class DialogoTutorialControl : DialogoControl
             Cutscene2();
     }
 
+    #region Dialogo Final
     private void Cutscene2(){
-        Debug.Log("OK");
+        if (Vector2.Distance(oJogador.transform.position, posicaoCutscene2) > 0.5)
+        {
+            var movimentoDirecao = (posicaoCutscene2 - oJogador.transform.position).normalized;
+            oJogador.GetComponent<Rigidbody2D>().velocity = movimentoDirecao * 2;
+
+            StartCoroutine(GetComponent<FimDaFase>().EscurecerTela());
+            oJogador.GetComponent<Animator>().SetTrigger("andando");
+        }
     }
 
-    #region Dialogo Final
-    private void DialogoFinal(){
+        private void DialogoFinal(){
         BloquearMovimentoJogador();
         if (!cutscene1Rodada)
             Cutscene1();
