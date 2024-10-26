@@ -5,7 +5,7 @@ using UnityEngine;
 public class DialogoControl : MonoBehaviour
 {
     [Header("Referências")]
-    private GameObject oJogador;
+    protected GameObject oJogador;
     [SerializeField] protected GameObject[] dialogos;
     protected int dialogoQuant;
 
