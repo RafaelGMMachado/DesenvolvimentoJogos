@@ -108,9 +108,9 @@ public class ControleDoJogador : MonoBehaviour
     }
 
     public void EspelharJogador(Vector2 vector){
-        var diferenca = Math.Abs(vector.x) - Math.Abs(transform.position.x);
+        var diferenca = Math.Abs(vector.x) - Math.Abs(transform.position.x); // Distância entre as posições
         diferenca /= Math.Abs(diferenca); // Vai ser 1 ou -1 
-        
+
         if (diferenca == 1)
             transform.localScale = new Vector3(1f, 1f, 1f);
         else
