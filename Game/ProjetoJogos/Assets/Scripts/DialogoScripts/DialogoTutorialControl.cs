@@ -49,6 +49,11 @@ public class DialogoTutorialControl : DialogoControl
             Cutscene2();
     }
 
+    private void Cutscene2(){
+        Debug.Log("OK");
+    }
+
+    #region Dialogo Final
     private void DialogoFinal(){
         BloquearMovimentoJogador();
         if (!cutscene1Rodada)
@@ -74,11 +79,9 @@ public class DialogoTutorialControl : DialogoControl
             cutscene1Rodada = true;
         }
     }
-    
-    private void Cutscene2(){
-        Debug.Log("OK");
-    }
+    #endregion
 
+    #region Tutorial
     private void EsperarDerrotarInimigos(){
         ControleDoInimigoTutorial[] inimigosNaFase = FindObjectsOfType<ControleDoInimigoTutorial>();
 
@@ -118,4 +121,5 @@ public class DialogoTutorialControl : DialogoControl
         if (Input.GetKeyDown(KeyCode.RightArrow))
             pressionouLadoDireito = true;
     }
+    #endregion
 }       
