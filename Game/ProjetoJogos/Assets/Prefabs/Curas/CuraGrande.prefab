@@ -242,4 +242,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c41f3541751bd4f4eaf9be9a0e47696e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vidaRecuperada: 2
+  vidaRecuperada: 6
