@@ -32,7 +32,7 @@ public class ControleDoJogador : MonoBehaviour
     private float tempoAtualDano;
     private bool levouDano;
 
-    private void Start()
+    protected virtual void Start()
     {
         oRigidbody2D = GetComponent<Rigidbody2D>();
         oAnimator = GetComponent<Animator>();
