@@ -5,6 +5,9 @@ using UnityEngine.XR;
 
 public class DialogoTutorialControl : DialogoControl
 {
+    [Header("Referências")]
+    protected GameObject oNPC;
+
     [Header("Tutorial Andar")]
     private bool pressionouCima;
     private bool pressionouBaixo;
@@ -14,17 +17,12 @@ public class DialogoTutorialControl : DialogoControl
     [Header("Tutorial Socar")]
     private bool pressionouSocar;
     private bool pressionouChutar;
-    
-    [Header("Último Diálogo")]
-    private bool cutscene1Rodada;
-    private Vector3 posicaoCutscene1;
-    private Vector3 posicaoCutscene2;
 
     private void Start()
     {
         Iniciar();
-        posicaoCutscene1 = new Vector3((float)-4.66, (float)-0.76);
-        posicaoCutscene2 = new Vector3(10, (float)-0.76);
+        oJogador = FindObjectOfType<ControleDoJogadorTutorial>().gameObject;
+        oNPC = FindObjectOfType<ControleDoNPCTutorial>().gameObject;
 
         StartCoroutine(MostrarDialogoComEspera(3));
         BloquearMovimentoJogador();
@@ -44,47 +42,26 @@ public class DialogoTutorialControl : DialogoControl
             EsperarDerrotarInimigos();
         else if(parteDiaologo == 5)
             DialogoFinal();
-        else
-            Cutscene2();
-    }
-
-    #region Dialogo Final
-    private void Cutscene2(){
-        if (Vector2.Distance(oJogador.transform.position, posicaoCutscene2) > 0.5)
-        {
-            var movimentoDirecao = (posicaoCutscene2 - oJogador.transform.position).normalized;
-            oJogador.GetComponent<Rigidbody2D>().velocity = movimentoDirecao * 2;
-
-            StartCoroutine(GetComponent<FimDaFase>().EscurecerTela());
-            oJogador.GetComponent<Animator>().SetTrigger("andando");
+        else{
+            oJogador.GetComponent<ControleDoJogadorTutorial>().MovimentarCutscene2();
+            oNPC.GetComponent<ControleDoNPCTutorial>().MovimentarCutscene2();
         }
     }
 
-        private void DialogoFinal(){
+    #region Dialogo Final
+    private void DialogoFinal(){
         BloquearMovimentoJogador();
-        if (!cutscene1Rodada)
-            Cutscene1();
+        if (!oNPC.GetComponent<ControleDoNPCTutorial>().cutscene1Rodada)
+            oNPC.GetComponent<ControleDoNPCTutorial>().MovimentarCutscene1();
+
+        if (!oJogador.GetComponent<ControleDoJogadorTutorial>().cutscene1Rodada)
+            oJogador.GetComponent<ControleDoJogadorTutorial>().MovimentarCutscene1();
         else{
             oJogador.GetComponent<Animator>().SetTrigger("parado");
             PassarDialogoAoClicarE(5, dialogoQuant);
         }
     }
 
-    private void Cutscene1(){
-        if (Vector2.Distance(oJogador.transform.position, posicaoCutscene1) > 0.5)
-        {
-            var movimentoDirecao = (posicaoCutscene1 - oJogador.transform.position).normalized;
-            oJogador.GetComponent<Rigidbody2D>().velocity = movimentoDirecao * 2;
-
-            oJogador.GetComponent<ControleDoJogador>().EspelharJogador(movimentoDirecao);
-            oJogador.GetComponent<Animator>().SetTrigger("andando");
-        }
-        else{
-            oJogador.GetComponent<Rigidbody2D>().velocity = Vector2.zero;
-            oJogador.GetComponent<ControleDoJogador>().EspelharJogador(new Vector2(posicaoCutscene2.x, posicaoCutscene2.y));
-            cutscene1Rodada = true;
-        }
-    }
     #endregion
 
     #region Tutorial
