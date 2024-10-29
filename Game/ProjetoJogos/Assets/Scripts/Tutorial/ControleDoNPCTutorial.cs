@@ -21,6 +21,8 @@ public class ControleDoNPCTutorial : MonoBehaviour
         {
             var movimentoDirecao = (posicaoCutscene2 - transform.position).normalized;
             GetComponent<Rigidbody2D>().velocity = movimentoDirecao * 2;
+            
+            EspelharNPC(movimentoDirecao);
             GetComponent<Animator>().SetTrigger("andando");
         }
     }

@@ -53,6 +53,9 @@ public class DialogoTutorialControl : DialogoControl
         BloquearMovimentoJogador();
         if (!oNPC.GetComponent<ControleDoNPCTutorial>().cutscene1Rodada)
             oNPC.GetComponent<ControleDoNPCTutorial>().MovimentarCutscene1();
+        else{
+            oNPC.GetComponent<Animator>().SetTrigger("parado");
+        }
 
         if (!oJogador.GetComponent<ControleDoJogadorTutorial>().cutscene1Rodada)
             oJogador.GetComponent<ControleDoJogadorTutorial>().MovimentarCutscene1();
