@@ -3619,11 +3619,11 @@ PrefabInstance:
       objectReference: {fileID: 2053747812, guid: 974b360354f5a8a4ab3580f03a17437c, type: 3}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.49
+      value: -9.96
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.46
+      value: -0.85
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3684,6 +3684,10 @@ PrefabInstance:
     - target: {fileID: 3963542241408653134, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: yMax
+      value: -0.7
       objectReference: {fileID: 0}
     - target: {fileID: 6052647147288012757, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: vidaMaxima
