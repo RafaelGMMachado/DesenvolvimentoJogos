@@ -16,30 +16,93 @@ AnimationClip:
   m_EulerCurves: []
   m_PositionCurves: []
   m_ScaleCurves: []
-  m_FloatCurves: []
+  m_FloatCurves:
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 2.3125
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Size.x
+    path: Visual/SpriteDoJogador
+    classID: 212
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 4.0625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.083333336
+        value: 4
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.25
+        value: 4.0625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.33333334
+        value: 4
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Size.y
+    path: Visual/SpriteDoJogador
+    classID: 212
+    script: {fileID: 0}
+    flags: 0
   m_PPtrCurves:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 21300000, guid: 25e5d81e752d86c4d9719a4bf8397e2a, type: 3}
+      value: {fileID: -1515469954, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     - time: 0.083333336
-      value: {fileID: 21300000, guid: 2c7b3f53416320b47be8c810eedcba2f, type: 3}
+      value: {fileID: 1727768517, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     - time: 0.16666667
-      value: {fileID: 21300000, guid: 202cb03febe8aee409cf13b87f425176, type: 3}
+      value: {fileID: -1712302898, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     - time: 0.25
-      value: {fileID: 21300000, guid: d6e337c9cecc5a445a4a21dac23d1184, type: 3}
+      value: {fileID: -772634880, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     - time: 0.33333334
-      value: {fileID: 21300000, guid: 41385059374de1340bea2b8c74f17fb1, type: 3}
+      value: {fileID: -880765865, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     - time: 0.41666666
-      value: {fileID: 21300000, guid: 488fe02beb980524aaed90b00603e6af, type: 3}
+      value: {fileID: -327323181, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     - time: 0.5
-      value: {fileID: 21300000, guid: 845597ade3872b541bd24c8289a7b9b0, type: 3}
-    - time: 0.5833333
-      value: {fileID: 21300000, guid: 21d733769f2254a4a8ce538777699f71, type: 3}
-    - time: 0.6666667
-      value: {fileID: 21300000, guid: 902bd8a55e441fc4e94967f5b4405039, type: 3}
-    - time: 0.75
-      value: {fileID: 21300000, guid: 6ba644b5ce47d4a4c8068c33bf2aa2f7, type: 3}
+      value: {fileID: -327323181, guid: 746e3087eec028047b93a34ca2245229, type: 3}
     attribute: m_Sprite
     path: Visual/SpriteDoJogador
     classID: 212
@@ -54,6 +117,15 @@ AnimationClip:
     genericBindings:
     - serializedVersion: 2
       path: 2051474422
+      attribute: 2368279999
+      script: {fileID: 0}
+      typeID: 212
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 2051474422
       attribute: 0
       script: {fileID: 0}
       typeID: 212
@@ -61,23 +133,29 @@ AnimationClip:
       isPPtrCurve: 1
       isIntCurve: 0
       isSerializeReferenceCurve: 0
+    - serializedVersion: 2
+      path: 2051474422
+      attribute: 4197328169
+      script: {fileID: 0}
+      typeID: 212
+      customType: 0
+      isPPtrCurve: 0
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 25e5d81e752d86c4d9719a4bf8397e2a, type: 3}
-    - {fileID: 21300000, guid: 2c7b3f53416320b47be8c810eedcba2f, type: 3}
-    - {fileID: 21300000, guid: 202cb03febe8aee409cf13b87f425176, type: 3}
-    - {fileID: 21300000, guid: d6e337c9cecc5a445a4a21dac23d1184, type: 3}
-    - {fileID: 21300000, guid: 41385059374de1340bea2b8c74f17fb1, type: 3}
-    - {fileID: 21300000, guid: 488fe02beb980524aaed90b00603e6af, type: 3}
-    - {fileID: 21300000, guid: 845597ade3872b541bd24c8289a7b9b0, type: 3}
-    - {fileID: 21300000, guid: 21d733769f2254a4a8ce538777699f71, type: 3}
-    - {fileID: 21300000, guid: 902bd8a55e441fc4e94967f5b4405039, type: 3}
-    - {fileID: 21300000, guid: 6ba644b5ce47d4a4c8068c33bf2aa2f7, type: 3}
+    - {fileID: -1515469954, guid: 746e3087eec028047b93a34ca2245229, type: 3}
+    - {fileID: 1727768517, guid: 746e3087eec028047b93a34ca2245229, type: 3}
+    - {fileID: -1712302898, guid: 746e3087eec028047b93a34ca2245229, type: 3}
+    - {fileID: -772634880, guid: 746e3087eec028047b93a34ca2245229, type: 3}
+    - {fileID: -880765865, guid: 746e3087eec028047b93a34ca2245229, type: 3}
+    - {fileID: -327323181, guid: 746e3087eec028047b93a34ca2245229, type: 3}
+    - {fileID: -327323181, guid: 746e3087eec028047b93a34ca2245229, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.76666665
+    m_StopTime: 0.51666665
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -92,7 +170,76 @@ AnimationClip:
     m_KeepOriginalPositionXZ: 0
     m_HeightFromFeet: 0
     m_Mirror: 0
-  m_EditorCurves: []
+  m_EditorCurves:
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 2.3125
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Size.x
+    path: Visual/SpriteDoJogador
+    classID: 212
+    script: {fileID: 0}
+    flags: 0
+  - serializedVersion: 2
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 4.0625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.083333336
+        value: 4
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.25
+        value: 4.0625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.33333334
+        value: 4
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 136
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_Size.y
+    path: Visual/SpriteDoJogador
+    classID: 212
+    script: {fileID: 0}
+    flags: 0
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0

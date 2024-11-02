@@ -3605,13 +3605,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 210281311479585194, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_Size.x
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 210281311479585194, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_Size.y
+      value: 3.9375
+      objectReference: {fileID: 0}
+    - target: {fileID: 210281311479585194, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2053747812, guid: 974b360354f5a8a4ab3580f03a17437c, type: 3}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9.84
+      value: -10.49
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.53
+      value: -1.46
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3662,12 +3674,52 @@ PrefabInstance:
       value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 946708022004144221, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
-      propertyPath: oRigidbody2D
-      value: 
+      propertyPath: tempoMaxDano
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3963542241408653134, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 3963542241408653134, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 6052647147288012757, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: vidaMaxima
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 8324163583673734014, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_Name
       value: Jogador
+      objectReference: {fileID: 0}
+    - target: {fileID: 8771077113396568676, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8771077113396568676, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 8937496926296677673, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7389
+      objectReference: {fileID: 0}
+    - target: {fileID: 8937496926296677673, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.7389
+      objectReference: {fileID: 0}
+    - target: {fileID: 8937496926296677673, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.7389
+      objectReference: {fileID: 0}
+    - target: {fileID: 8937496926296677673, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.31
+      objectReference: {fileID: 0}
+    - target: {fileID: 8937496926296677673, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.5221
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
