@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8771077113396568676}
   - component: {fileID: 3446225165740870951}
   - component: {fileID: 3708658325811873169}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisorDoChute
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 3963542241408653134}
   - component: {fileID: 490014381005736668}
   - component: {fileID: 556112289922089969}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisorDoSoco
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -191,7 +191,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 342712282114387898}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisoresDeAtaque
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -331,6 +331,89 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &6986548401285108686
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3226222442883190420}
+  - component: {fileID: 4280811255239424487}
+  - component: {fileID: 7605525137314080218}
+  m_Layer: 3
+  m_Name: ColisorDeDano
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3226222442883190420
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6986548401285108686}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 654859197810526782}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!70 &4280811255239424487
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6986548401285108686}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.20104563, y: -0.5609822}
+  m_Size: {x: 1.4987428, y: 2.8612933}
+  m_Direction: 0
+--- !u!114 &7605525137314080218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6986548401285108686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 311faad0113b79b48896742959ded974, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  jogadorVivo: 0
+  tempoGameOver: 1.8
+  vidaMaxima: 20
 --- !u!1 &8324163583673734014
 GameObject:
   m_ObjectHideFlags: 0
@@ -340,10 +423,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 654859197810526782}
-  - component: {fileID: 6795259250709258909}
+  - component: {fileID: 14523262595342865}
   - component: {fileID: 2209579964104056212}
   - component: {fileID: 946708022004144221}
-  - component: {fileID: 6052647147288012757}
   - component: {fileID: 745374008233978768}
   - component: {fileID: 5331431422737864702}
   m_Layer: 0
@@ -368,10 +450,11 @@ Transform:
   m_Children:
   - {fileID: 8634569909395392020}
   - {fileID: 342712282114387898}
+  - {fileID: 3226222442883190420}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!70 &6795259250709258909
-CapsuleCollider2D:
+--- !u!61 &14523262595342865
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -402,9 +485,19 @@ CapsuleCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -0.20104563, y: -0.5609822}
-  m_Size: {x: 1.4987428, y: 2.8612933}
-  m_Direction: 0
+  m_Offset: {x: -0.09079647, y: -1.8287973}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.3712139, y: 0.3445816}
+  m_EdgeRadius: 0
 --- !u!50 &2209579964104056212
 Rigidbody2D:
   serializedVersion: 4
@@ -413,11 +506,11 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8324163583673734014}
-  m_BodyType: 1
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 0
@@ -431,7 +524,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!114 &946708022004144221
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -445,27 +538,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   velocidadeJogador: 5
+  podeMovimentar: 0
   xMin: -13
   xMax: 65
   yMin: -7.8
   yMax: 0.61
   tempoMaxEntreAtaques: 0.5
   tempoMaxDano: 0.5
---- !u!114 &6052647147288012757
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8324163583673734014}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 311faad0113b79b48896742959ded974, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  jogadorVivo: 0
-  tempoGameOver: 1.8
-  vidaMaxima: 20
 --- !u!95 &745374008233978768
 Animator:
   serializedVersion: 5

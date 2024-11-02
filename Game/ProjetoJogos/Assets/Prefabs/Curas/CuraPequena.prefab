@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3948922254941440968}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44,7 +44,7 @@ GameObject:
   - component: {fileID: 8364177908362408648}
   - component: {fileID: 6579194807118074046}
   - component: {fileID: 4764345494912498245}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: SpriteDeCura
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -162,7 +162,7 @@ GameObject:
   - component: {fileID: 7723333344466651513}
   - component: {fileID: 809165209582242797}
   - component: {fileID: 911033167784617402}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: CuraPequena
   m_TagString: Untagged
   m_Icon: {fileID: 0}
