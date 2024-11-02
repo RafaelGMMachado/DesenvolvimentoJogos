@@ -21198,11 +21198,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8
+      value: -8.01
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.61
+      value: 0.47
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -21235,6 +21235,14 @@ PrefabInstance:
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: xMax
+      value: 3.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: yMin
+      value: -1.5
       objectReference: {fileID: 0}
     - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: oPaineisDeDialogo

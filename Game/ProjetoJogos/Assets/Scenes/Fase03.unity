@@ -75781,7 +75781,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2262423943221160359}
   - component: {fileID: 3824188544427457460}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: SpriteDoInimigo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76104,7 +76104,7 @@ GameObject:
   - component: {fileID: 1052776430}
   - component: {fileID: 1052776437}
   - component: {fileID: 3533712528286269179}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Boss
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76135,7 +76135,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2998271937631503016}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76213,11 +76213,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -17.5
+      value: -17.64
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.06
+      value: -2.51
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -76262,6 +76262,22 @@ PrefabInstance:
     - target: {fileID: 946708022004144221, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: yMin
       value: -5.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: xMax
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: xMin
+      value: -22
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: yMax
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: yMin
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 8324163583673734014, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_Name
@@ -76571,7 +76587,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8411781204250728191}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisoresDeAtaque
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76606,7 +76622,7 @@ GameObject:
   - component: {fileID: 492661529043514288}
   - component: {fileID: 1472166646966881659}
   - component: {fileID: 8127085543038302675}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisorDoSocoFraco
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -76642,7 +76658,7 @@ GameObject:
   - component: {fileID: 4468034618894667925}
   - component: {fileID: 8267923711993337652}
   - component: {fileID: 484238773268607572}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisorDoSocoForte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
