@@ -21006,14 +21006,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 946708022004144221, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
-      propertyPath: xMax
-      value: 78
-      objectReference: {fileID: 0}
-    - target: {fileID: 946708022004144221, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
-      propertyPath: yMin
-      value: -3
-      objectReference: {fileID: 0}
     - target: {fileID: 8324163583673734014, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_Name
       value: Jogador
