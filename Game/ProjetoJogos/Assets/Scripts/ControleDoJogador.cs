@@ -78,8 +78,22 @@ public class ControleDoJogador : MonoBehaviour
         }
     }
 
-    private void ReceberInputs(){
-        movimentoInput = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")); // Armazena a direção que o Jogador quer seguir. O GetAxisRaw pega tanto as setinhas quanto o awsd
+    private void ReceberInputs()
+    {
+        float horizontal = 0f;
+        float vertical = 0f;
+
+        if (Input.GetKey(KeyCode.UpArrow))
+            vertical = 1f;
+        else if (Input.GetKey(KeyCode.DownArrow))
+            vertical = -1f;
+
+        if (Input.GetKey(KeyCode.RightArrow))
+            horizontal = 1f;
+        else if (Input.GetKey(KeyCode.LeftArrow))
+            horizontal = -1f;
+
+        movimentoInput = new Vector2(horizontal, vertical);
     }
 
     private void TrocarAnimacoes(){
