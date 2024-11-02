@@ -7,6 +7,7 @@ using UnityEngine.Analytics;
 public class ControleDoJogador : MonoBehaviour
 {
     [Header("Referências Gerais")]
+    
     private Rigidbody2D oRigidbody2D;
     private Animator oAnimator;
 
@@ -42,7 +43,7 @@ public class ControleDoJogador : MonoBehaviour
 
     private void Update()
     {
-        if (GetComponent<VidaDoJogador>().jogadorVivo)
+        if (GetComponentInChildren<VidaDoJogador>().jogadorVivo)
         {
             RodarCronometroDosAtaques();
             
