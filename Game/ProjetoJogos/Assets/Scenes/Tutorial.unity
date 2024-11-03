@@ -23685,41 +23685,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!70 &5889018681411710623
-CapsuleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8967016151259602812}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: -0.20104563, y: -0.5609822}
-  m_Size: {x: 1.4987428, y: 2.8612933}
-  m_Direction: 0
 --- !u!4 &5931488530758219815
 Transform:
   m_ObjectHideFlags: 0
@@ -24911,7 +24876,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 496211778141521468}
-  - component: {fileID: 5889018681411710623}
   - component: {fileID: 1251545799396381078}
   - component: {fileID: 8967016151259602814}
   - component: {fileID: 8967016151259602815}
