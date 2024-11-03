@@ -76279,10 +76279,6 @@ PrefabInstance:
       propertyPath: yMin
       value: -6
       objectReference: {fileID: 0}
-    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
-      propertyPath: tempoMaxDano
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8324163583673734014, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_Name
       value: Jogador
