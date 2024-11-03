@@ -62,9 +62,9 @@ public class BossControles : MonoBehaviour
     private void EspelharInimigo(){
         // Inimigo sempre olha na direção do jogador
         if (oJogador.transform.position.x > transform.position.x)
-            transform.localScale = new Vector3(-1f, 1f, 1f);
-        else if (oJogador.transform.position.x < transform.position.x)
             transform.localScale = new Vector3(1f, 1f, 1f);
+        else if (oJogador.transform.position.x < transform.position.x)
+            transform.localScale = new Vector3(-1f, 1f, 1f);
     }
 
     private void SeguirJogador(){
@@ -90,10 +90,10 @@ public class BossControles : MonoBehaviour
     private void IniciarAtaque(){
         switch (ataqueAtualInimigo) {
             case 0:
-                oAnimator.SetTrigger("socando-fraco");
+                oAnimator.SetTrigger("socando");
                 break;
             case 1:
-                oAnimator.SetTrigger("socando-forte");
+                oAnimator.SetTrigger("chutando");
                 break;
         }
 
