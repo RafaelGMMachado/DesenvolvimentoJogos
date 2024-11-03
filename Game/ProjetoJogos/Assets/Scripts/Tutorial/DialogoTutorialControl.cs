@@ -31,6 +31,7 @@ public class DialogoTutorialControl : DialogoControl
     private void Update()
     {
         if (parteDiaologo == 1){
+            BloquearMovimentoJogador();
             PassarDialogoAoClicarE(0, 2);
             dialogos[dialogoAtual].SetActive(true);
         }
@@ -90,6 +91,7 @@ public class DialogoTutorialControl : DialogoControl
     }
 
     private void TutorialAndar(){
+        LiberarMovimentoJogador();
         VerificarInputsAndar();
         if (pressionouCima && pressionouBaixo && pressionouLadoEsquerdo && pressionouLadoDireito){
             PassarDialogo();
