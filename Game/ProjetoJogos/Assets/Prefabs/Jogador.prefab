@@ -544,7 +544,7 @@ MonoBehaviour:
   yMin: -7.8
   yMax: 0.61
   tempoMaxEntreAtaques: 0.5
-  tempoMaxDano: 0.5
+  tempoMaxDano: 0.1
   oPaineisDeDialogo: {fileID: 0}
   cutscene1Rodada: 0
 --- !u!95 &745374008233978768
