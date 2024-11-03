@@ -1327,7 +1327,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Sara
+  m_text: Scott
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7f2b503ea99e39e47afc1d62b240ab48, type: 2}
   m_sharedMaterial: {fileID: 9014773986260029652, guid: 7f2b503ea99e39e47afc1d62b240ab48, type: 2}
