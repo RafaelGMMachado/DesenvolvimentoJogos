@@ -63,8 +63,6 @@ public class BossVida : MonoBehaviour
                 GetComponent<BossControles>().RodarAnimacaoDeDerrota();
                 SpawnarComida();
                 UIManager.instance.DesativarPainelInimigo();
-
-                Destroy(this.gameObject, tempoParaSumir); // Destroi o objeto apenas depois do tempo especificado.
             }
         }
     }
