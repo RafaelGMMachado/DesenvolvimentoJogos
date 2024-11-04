@@ -17,7 +17,6 @@ public class ControleDoJogadorTutorial : ControleDoJogador
     protected override void Start()
     {
         base.Start();
-        podeMovimentar = false;
         cutscene1Rodada = false;
         posicaoCutscene1 = new Vector3((float)-4.66, (float)-0.76);
         posicaoCutscene2 = new Vector3(10, (float)-0.76);
