@@ -6,14 +6,16 @@ using UnityEngine.AI;
 
 public class ControleDoNPCTutorial : MonoBehaviour
 {
+    private GameObject oJogador;
     private Vector3 posicaoCutscene1;
     public bool cutscene1Rodada;
     private Vector3 posicaoCutscene2;
 
     private void Start()
     {
+        oJogador = FindObjectOfType<ControleDoJogador>().gameObject;
         posicaoCutscene1 = new Vector3((float)-1.5, (float)-0.76);
-        posicaoCutscene2 = new Vector3(10, (float)-0.76);
+        posicaoCutscene2 = new Vector3(-4, (float)0.7);
     }
 
     public void MovimentarCutscene2(){
@@ -38,7 +40,7 @@ public class ControleDoNPCTutorial : MonoBehaviour
         }
         else{
             GetComponent<Rigidbody2D>().velocity = Vector2.zero;
-            EspelharNPC(new Vector2(posicaoCutscene2.x, posicaoCutscene2.y));
+            EspelharNPC();
             cutscene1Rodada = true;
         }
     }
@@ -50,6 +52,14 @@ public class ControleDoNPCTutorial : MonoBehaviour
         if (diferenca == 1)
             transform.localScale = new Vector3(1f, 1f, 1f);
         else
+            transform.localScale = new Vector3(-1f, 1f, 1f);
+    }
+
+    public void EspelharNPC(){
+        // Inimigo sempre olha na direção do jogador
+        if (oJogador.transform.position.x > transform.position.x)
+            transform.localScale = new Vector3(1f, 1f, 1f);
+        else if (oJogador.transform.position.x < transform.position.x)
             transform.localScale = new Vector3(-1f, 1f, 1f);
     }
 }
