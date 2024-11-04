@@ -8,16 +8,20 @@ public class FimDaFase2 : FimDaFase
 {
     private BossControlesFase2 oBoss;
     private ControleDoJogador oJogador;
+    private DialogoFase2Control oDialogo;
     private bool cutsceneRodando;
+    private bool cutsceneRodada;
     private int cena;
     private Vector3 posicao1;
 
     private void Start(){
         oBoss = FindObjectOfType<BossControlesFase2>();
         oJogador = FindObjectOfType<ControleDoJogador>();
+        oDialogo = FindObjectOfType<DialogoFase2Control>();
+        
         cutsceneRodando = false;
         cena = 1;
-        posicao1 = new Vector3((float)57.5, (float)-3.3);
+        posicao1 = new Vector3((float)57.5, (float)-2.5);
     }
 
     protected override void OnTriggerEnter2D(Collider2D other){
@@ -43,10 +47,15 @@ public class FimDaFase2 : FimDaFase
             else if (cena == 2){
                 oJogador.oAnimator.SetTrigger("parado");
                 oBoss.AndarParaPosicao1();
+                if (oBoss.cutsceneRodada)
+                    cena++;
             }
-        }
-        else{
-            StartCoroutine(EscurecerTela());
+            else {
+                oBoss.oAnimator.SetTrigger("parado");
+                oDialogo.dialogoRodando = true;
+                if (oDialogo.dialogoRodado)
+                    StartCoroutine(EscurecerTela());
+            }
         }
     }
 

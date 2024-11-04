@@ -8,19 +8,21 @@ public class BossControlesFase2 : MonoBehaviour
 {
     [Header("Referências Gerais")]
     private Rigidbody2D oRigidbody2D;
-    private Animator oAnimator;
+    public Animator oAnimator;
 
     [Header("Posições")]
     private Vector3 posicao1;
     private Vector2 movimentoDirecao;
     private bool cutsceneRodando;
+    public bool cutsceneRodada;
 
     private void Start()
     {
         oRigidbody2D = GetComponent<Rigidbody2D>();
         oAnimator = GetComponent<Animator>();
-        posicao1 = new Vector3(60, (float)-4.5);
+        posicao1 = new Vector3(60, (float)-3.7);
         cutsceneRodando = false;
+        cutsceneRodada = false;
     }
 
     private void Update(){
@@ -41,6 +43,7 @@ public class BossControlesFase2 : MonoBehaviour
         else{
             oRigidbody2D.velocity = Vector2.zero;
             oAnimator.SetTrigger("parado");
+            cutsceneRodada = true;
         }
     }
     
