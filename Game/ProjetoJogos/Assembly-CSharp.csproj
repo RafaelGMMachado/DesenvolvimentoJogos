@@ -103,6 +103,7 @@
     <Compile Include="Assets\Scripts\ControleDeDrop.cs" />
     <Compile Include="Assets\Scripts\ControleDoInimigo.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
+    <Compile Include="Assets\Scripts\Cenas\FimDaFase2.cs" />
     <Compile Include="Assets\Scripts\Menu.cs" />
     <Compile Include="Assets\Scripts\Tutorial\ControleDoJogadorTutorial.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
@@ -120,6 +121,7 @@
     <Compile Include="Assets\Scripts\UIManager.cs" />
     <Compile Include="Assets\Scripts\AreaDeLuta.cs" />
     <Compile Include="Assets\Scripts\Boss\BossVida.cs" />
+    <Compile Include="Assets\Scripts\Cenas\BossControlesFase2.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
   </ItemGroup>
   <ItemGroup>

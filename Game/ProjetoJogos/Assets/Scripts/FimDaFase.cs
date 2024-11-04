@@ -6,10 +6,10 @@ using UnityEngine.SceneManagement;
 
 public class FimDaFase : MonoBehaviour
 {
-    [SerializeField] private float tempoParaEscurecer;
-    [SerializeField] private float tempoParaCarregarNovaFase;
+    [SerializeField] protected float tempoParaEscurecer;
+    [SerializeField] protected float tempoParaCarregarNovaFase;
     
-    [SerializeField] private string nomeProxFase;
+    [SerializeField] protected string nomeProxFase;
 
     public IEnumerator EscurecerTela(){
         yield return new WaitForSeconds(tempoParaEscurecer);
@@ -19,7 +19,7 @@ public class FimDaFase : MonoBehaviour
         SceneManager.LoadScene(nomeProxFase);
     }
 
-    private void OnTriggerEnter2D(Collider2D other){
+    protected virtual void OnTriggerEnter2D(Collider2D other){
         if (other.gameObject.GetComponent<ControleDoJogador>() != null){
             ControleDoInimigo[] inimigosNaFase = FindObjectsOfType<ControleDoInimigo>();
             if (inimigosNaFase.Length == 0)
