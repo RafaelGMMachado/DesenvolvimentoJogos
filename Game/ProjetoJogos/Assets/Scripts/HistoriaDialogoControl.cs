@@ -12,6 +12,9 @@ public class HistoriaDialogoControl : DialogoControl
     [SerializeField] protected GameObject[] dialogos2;
     [SerializeField] protected GameObject[] dialogos3;
 
+    [Header("Controles")]
+    private int dialogoAnterior; // É um puxadinho que fiz para funcionar uma transição de cena que queria
+
     private void Start()
     {
         Iniciar();
@@ -31,6 +34,13 @@ public class HistoriaDialogoControl : DialogoControl
         }
         else if(parteDialogo == 3){
             PassarDialogoAoClicarE();
+
+            if(dialogoAtual == 1 && dialogoAnterior == 0){
+                dialogoAnterior = 1;
+                cenas[cenaAtual].SetActive(false);
+                cenaAtual ++;
+                cenas[cenaAtual].SetActive(true);
+            }
         }
         else{
             dialogos[dialogoAtual-1].SetActive(true);
@@ -44,6 +54,7 @@ public class HistoriaDialogoControl : DialogoControl
             dialogoAtual = 0;
             dialogoQuant = dialogos.Length;
             dialogoMax = dialogoQuant;
+            dialogoAnterior = 0;
 
             dialogos[0].SetActive(true);
             cenas[cenaAtual].SetActive(false);
