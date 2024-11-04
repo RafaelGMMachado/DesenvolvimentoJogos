@@ -20959,7 +20959,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5162535922905527687, guid: dec14ff4a10afbf4d8cfcb89d877ea93, type: 3}
       propertyPath: m_text
-      value: Morello
+      value: Scott
       objectReference: {fileID: 0}
     - target: {fileID: 7188930643987927406, guid: dec14ff4a10afbf4d8cfcb89d877ea93, type: 3}
       propertyPath: m_Name
@@ -21321,7 +21321,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5162535922905527687, guid: dec14ff4a10afbf4d8cfcb89d877ea93, type: 3}
       propertyPath: m_text
-      value: Morello
+      value: Scott
       objectReference: {fileID: 0}
     - target: {fileID: 7188930643987927406, guid: dec14ff4a10afbf4d8cfcb89d877ea93, type: 3}
       propertyPath: m_Name
