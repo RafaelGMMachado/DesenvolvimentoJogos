@@ -30,17 +30,17 @@ public class DialogoTutorialControl : DialogoControl
 
     private void Update()
     {
-        if (parteDiaologo == 1){
+        if (parteDialogo == 1){
             PassarDialogoAoClicarE(0, 2);
             dialogos[dialogoAtual].SetActive(true);
         }
-        else if(parteDiaologo == 2)
+        else if(parteDialogo == 2)
             TutorialAndar();
-        else if(parteDiaologo == 3)
+        else if(parteDialogo == 3)
             TutorialSocar();
-        else if(parteDiaologo == 4)
+        else if(parteDialogo == 4)
             EsperarDerrotarInimigos();
-        else if(parteDiaologo == 5)
+        else if(parteDialogo == 5)
             DialogoFinal();
         else{
             oJogador.GetComponent<ControleDoJogadorTutorial>().MovimentarCutscene2();
@@ -73,7 +73,7 @@ public class DialogoTutorialControl : DialogoControl
 
         if (inimigosNaFase.Length == 0){
             PassarDialogo();
-            parteDiaologo ++;
+            parteDialogo ++;
         }   
     }
 
@@ -85,7 +85,7 @@ public class DialogoTutorialControl : DialogoControl
 
         if (pressionouSocar && pressionouChutar){
             PassarDialogo();
-            parteDiaologo ++;
+            parteDialogo ++;
         }
     }
 
@@ -93,7 +93,7 @@ public class DialogoTutorialControl : DialogoControl
         VerificarInputsAndar();
         if (pressionouCima && pressionouBaixo && pressionouLadoEsquerdo && pressionouLadoDireito){
             PassarDialogo();
-            parteDiaologo ++;
+            parteDialogo ++;
         }
     }
 

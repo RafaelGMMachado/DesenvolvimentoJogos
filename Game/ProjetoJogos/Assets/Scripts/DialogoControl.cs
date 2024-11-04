@@ -10,7 +10,7 @@ public class DialogoControl : MonoBehaviour
     protected int dialogoQuant;
 
     [Header("Controle")]
-    protected int parteDiaologo;
+    protected int parteDialogo;
     protected int dialogoAtual;
     protected int dialogoMax;
     protected bool dialogoIniciado;
@@ -18,7 +18,7 @@ public class DialogoControl : MonoBehaviour
 
     protected void Iniciar()
     {
-        parteDiaologo = 1;
+        parteDialogo = 1;
         dialogoAtual = 0;
         dialogoFinalizado = false;
         dialogoIniciado = false;
@@ -35,7 +35,7 @@ public class DialogoControl : MonoBehaviour
         if (!dialogoFinalizado)
             ControleDialogo(liberarJogador);
         else{
-            parteDiaologo ++;
+            parteDialogo ++;
             dialogoIniciado = false;
             dialogoFinalizado = false;
         }
