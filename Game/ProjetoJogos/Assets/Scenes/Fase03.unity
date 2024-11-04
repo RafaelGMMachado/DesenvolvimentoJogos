@@ -76062,6 +76062,14 @@ PrefabInstance:
       propertyPath: yMin
       value: -6
       objectReference: {fileID: 0}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: tempoMaxEntreAtaques
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5331431422737864702, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+      propertyPath: dropsVaziosMax
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8324163583673734014, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_Name
       value: Jogador
@@ -76260,6 +76268,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 942730984232290129, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
+      propertyPath: velocidadeInimigo
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 942730984232290129, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
+      propertyPath: distanciaParaAtacar
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 942730984232290129, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
+      propertyPath: tempoMaxEntreAtaques
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 1000164058772369239, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.22
@@ -76299,6 +76319,14 @@ PrefabInstance:
     - target: {fileID: 1000164058772369239, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5144328510539964820, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
+      propertyPath: hpMaximo
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5144328510539964820, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
+      propertyPath: inimigoNome
+      value: Produtor
       objectReference: {fileID: 0}
     - target: {fileID: 7193704832309231307, guid: 6969f3af1ec41a5439615ff822349d2e, type: 3}
       propertyPath: m_Name

@@ -110,6 +110,7 @@ public class BossControles : MonoBehaviour
         else{
             oRigidbody2D.velocity = Vector2.zero;
             oAnimator.SetTrigger("parado");
+            EspelharInimigo();
             curando = true;
         }
     }
