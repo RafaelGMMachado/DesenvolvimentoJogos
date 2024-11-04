@@ -62,6 +62,7 @@ public class DialogoTutorialControl : DialogoControl
             oJogador.GetComponent<ControleDoJogadorTutorial>().MovimentarCutscene1();
         else{
             oJogador.GetComponent<Animator>().SetTrigger("parado");
+            oNPC.GetComponent<ControleDoNPCTutorial>().EspelharNPC();
             PassarDialogoAoClicarE(5, dialogoQuant);
         }
     }
