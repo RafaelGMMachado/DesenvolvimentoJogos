@@ -18,7 +18,7 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioSource musicaDeGameOver;
 
     private void Awake(){
-        DontDestroyOnLoad(this.gameObject); // Evita que o gameobject seja destruido nas trocas de fase. Dessa forma, a trilha sonora não fica resetando 
+        // DontDestroyOnLoad(this.gameObject); // Evita que o gameobject seja destruido nas trocas de fase. Dessa forma, a trilha sonora não fica resetando 
 
         if (instance == null)
             instance = this;
