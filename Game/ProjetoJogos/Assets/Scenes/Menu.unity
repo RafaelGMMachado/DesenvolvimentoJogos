@@ -691,7 +691,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58b54f02e8b74db42a0c90a3b5c1a856, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nomeDaPrimeiraFase: Tutorial
+  nomeDaPrimeiraFase: Historia
 --- !u!114 &495205095
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -782,6 +782,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SoundManager
       objectReference: {fileID: 0}
+    - target: {fileID: 8217858724607828837, guid: 5f6171b7c417c904f9c214b825abae47, type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: d03ebe9eeed148549a51815217aa43a0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

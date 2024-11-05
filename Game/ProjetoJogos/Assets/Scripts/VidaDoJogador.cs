@@ -36,13 +36,13 @@ public class VidaDoJogador : MonoBehaviour
         if(jogadorVivo){
             vidaAtual -= danoRecebido;
             
-            GetComponent<ControleDoJogador>().RodarAnimacaoDeDano();
+            GetComponentInParent<ControleDoJogador>().RodarAnimacaoDeDano();
             UIManager.instance.AtualizarBarraDeVidaJogador(vidaMaxima, vidaAtual);
             SoundManager.instance.danoJogador.Play();
 
             if (vidaAtual <= 0){
                 jogadorVivo = false;
-                GetComponent<ControleDoJogador>().RodarAnimacaoDeDerrota();
+                GetComponentInParent<ControleDoJogador>().RodarAnimacaoDeDerrota();
                 StartCoroutine(AtivarGameOver());
             }
         }

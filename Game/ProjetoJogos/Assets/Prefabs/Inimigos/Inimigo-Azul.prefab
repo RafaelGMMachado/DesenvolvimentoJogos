@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1875249809696293353}
   - component: {fileID: 1027974628591955580}
   - component: {fileID: 4951059404718337405}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Inimigo-Azul
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -166,7 +166,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6412940744093624922}
   - component: {fileID: 2735099717960539655}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: SpriteDoInimigo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -251,7 +251,7 @@ GameObject:
   - component: {fileID: 3040015464965745070}
   - component: {fileID: 7872618573207666597}
   - component: {fileID: 925719730496618076}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisorDoSocoFraco
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -342,7 +342,7 @@ GameObject:
   - component: {fileID: 4622541315805443667}
   - component: {fileID: 3870450006853039130}
   - component: {fileID: 2825629002825320640}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisorDoSocoForte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -431,7 +431,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7170233086351420424}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -463,7 +463,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8065640359430155760}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColisoresDeAtaque
   m_TagString: Untagged
   m_Icon: {fileID: 0}

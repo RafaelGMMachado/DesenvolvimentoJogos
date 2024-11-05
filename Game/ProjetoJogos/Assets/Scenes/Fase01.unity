@@ -20968,11 +20968,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8
+      value: -7.83
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.61
+      value: 0.24
       objectReference: {fileID: 0}
     - target: {fileID: 654859197810526782, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -21006,11 +21006,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 946708022004144221, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: xMax
-      value: 78
+      value: 78.5
       objectReference: {fileID: 0}
-    - target: {fileID: 946708022004144221, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
+    - target: {fileID: 5093499049421541229, guid: 85a13c2f4b2d44746bf40ee075beb7d8, type: 3}
       propertyPath: yMin
       value: -3
       objectReference: {fileID: 0}
@@ -21263,6 +21263,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SoundManager
       objectReference: {fileID: 0}
+    - target: {fileID: 8217858724607828837, guid: 5f6171b7c417c904f9c214b825abae47, type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: b2dc35c1b23bc6d449d5ee61b2095007, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

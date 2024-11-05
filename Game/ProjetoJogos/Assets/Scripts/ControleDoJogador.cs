@@ -7,8 +7,9 @@ using UnityEngine.Analytics;
 public class ControleDoJogador : MonoBehaviour
 {
     [Header("Referências Gerais")]
-    private Rigidbody2D oRigidbody2D;
-    private Animator oAnimator;
+    
+    public Rigidbody2D oRigidbody2D;
+    public Animator oAnimator;
 
     [Header("Movimento do Jogador")]
     [SerializeField] private float velocidadeJogador; // Esse [SerializeField] faz a variável poder ser acessada pelo inspector do Unity mesmo sendo privada
@@ -42,7 +43,7 @@ public class ControleDoJogador : MonoBehaviour
 
     private void Update()
     {
-        if (GetComponent<VidaDoJogador>().jogadorVivo)
+        if (GetComponentInChildren<VidaDoJogador>().jogadorVivo)
         {
             RodarCronometroDosAtaques();
             

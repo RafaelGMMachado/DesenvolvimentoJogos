@@ -6,29 +6,23 @@ using UnityEngine.SceneManagement;
 public class PainelGameOver : MonoBehaviour
 {
     [SerializeField] private string nomeDoMenu;
+    [SerializeField] private string nomeDaPrimeiraFase;
     
     private void Start(){
         SoundManager.instance.TocarMusicaDeGameOver();
     }
 
-    private void Update()
-    {
-        ReceberInputs();
-    }
-
-    private void ReceberInputs(){
-        if(Input.GetKeyDown(KeyCode.R))
-            ReiniciarPartida();
-        if(Input.GetKeyDown(KeyCode.Escape))
-            VoltarAoMenu();
-    }
-
-    private void ReiniciarPartida(){
+    public void Continuar(){
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         SoundManager.instance.TocarMusicaDeFundo();
     }
+    
+    public void Reiniciar(){
+        SceneManager.LoadScene(nomeDaPrimeiraFase);
+        SoundManager.instance.TocarMusicaDeFundo();
+    }
 
-    private void VoltarAoMenu(){
+    public void VoltarAoMenu(){
         SceneManager.LoadScene(nomeDoMenu);
     }
 }

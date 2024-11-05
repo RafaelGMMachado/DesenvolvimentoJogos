@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 4c74d822dcc9f434fae06490bb30a1a4
   - enabled: 1
+    path: Assets/Scenes/Historia.unity
+    guid: d45657e0ca3e94b4e81f5bdecdc08e52
+  - enabled: 1
     path: Assets/Scenes/Tutorial.unity
     guid: bb431800617201b469be915ac8d1b69e
   - enabled: 1
@@ -20,4 +23,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Fase03.unity
     guid: 3f8a923cddc0e57469ba26cdf6562297
+  - enabled: 1
+    path: Assets/Scenes/Fim.unity
+    guid: cbc2d8a63946d1746887e8b05b2d35a6
   m_configObjects: {}

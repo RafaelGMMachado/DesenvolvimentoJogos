@@ -14,6 +14,7 @@ public class BossControles : MonoBehaviour
     [Header("Movimento do Inimigo")]
     [SerializeField] private float velocidadeInimigo;
     private Vector2 movimentoDirecao;
+    private bool podeMovimentar;
 
     [Header("Controle do Ataque")]
     [SerializeField] private float tempoMaxEntreAtaques;
@@ -43,9 +44,11 @@ public class BossControles : MonoBehaviour
             IrRecuperar();
         }
         else if (GetComponent<BossVida>().inimigoVivo){
-            RodarCronometroDosAtaques();
-            EspelharInimigo();
-            SeguirJogador();
+            if (podeMovimentar){
+                RodarCronometroDosAtaques();
+                EspelharInimigo();
+                SeguirJogador();
+            }
         }
         else
             RodarAnimacaoDeDerrota();
@@ -83,17 +86,16 @@ public class BossControles : MonoBehaviour
 
     private void SortearAtaque(){
         ataqueAtualInimigo = Random.Range(0, quantAtaquesInimigo);
-        // Debug.Log(ataqueAtualInimigo);
         if (podeAtacar) IniciarAtaque();
     }
 
     private void IniciarAtaque(){
         switch (ataqueAtualInimigo) {
             case 0:
-                oAnimator.SetTrigger("socando-fraco");
+                oAnimator.SetTrigger("socando");
                 break;
             case 1:
-                oAnimator.SetTrigger("socando-forte");
+                oAnimator.SetTrigger("chutando");
                 break;
         }
 
@@ -110,6 +112,7 @@ public class BossControles : MonoBehaviour
         else{
             oRigidbody2D.velocity = Vector2.zero;
             oAnimator.SetTrigger("parado");
+            EspelharInimigo();
             curando = true;
         }
     }
@@ -133,7 +136,15 @@ public class BossControles : MonoBehaviour
     }
 
     public void RodarAnimacaoDeDerrota(){
-        oAnimator.Play("inimigo-derrotado");
+        oAnimator.Play("boss-curando2");
         oRigidbody2D.velocity = Vector2.zero;
+    }
+
+    public void BloquearMovimentoBoss(){
+        podeMovimentar = false;
+    }
+    
+    public void LiberarMovimentoBoss(){
+        podeMovimentar = true;
     }
 }

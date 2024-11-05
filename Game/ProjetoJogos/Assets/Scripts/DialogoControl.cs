@@ -10,7 +10,7 @@ public class DialogoControl : MonoBehaviour
     protected int dialogoQuant;
 
     [Header("Controle")]
-    protected int parteDiaologo;
+    protected int parteDialogo;
     protected int dialogoAtual;
     protected int dialogoMax;
     protected bool dialogoIniciado;
@@ -18,8 +18,7 @@ public class DialogoControl : MonoBehaviour
 
     protected void Iniciar()
     {
-        oJogador = FindObjectOfType<ControleDoJogador>().gameObject;
-        parteDiaologo = 1;
+        parteDialogo = 1;
         dialogoAtual = 0;
         dialogoFinalizado = false;
         dialogoIniciado = false;
@@ -27,27 +26,27 @@ public class DialogoControl : MonoBehaviour
         dialogoMax = dialogoQuant;
     }
 
-    protected void PassarDialogoAoClicarE(int? dialogoInicial = null, int? dialogoFinal = null){
+    protected void PassarDialogoAoClicarE(int? dialogoInicial = null, int? dialogoFinal = null, bool liberarJogador = false){
         if (!dialogoIniciado){
             dialogoAtual = dialogoInicial?? dialogoAtual;
             dialogoMax = dialogoFinal?? dialogoMax;
         }
 
         if (!dialogoFinalizado)
-            ControleDialogo();
+            ControleDialogo(liberarJogador);
         else{
-            parteDiaologo ++;
+            parteDialogo ++;
             dialogoIniciado = false;
             dialogoFinalizado = false;
         }
     }
 
-    private void ControleDialogo()
+    private void ControleDialogo(bool liberarJogador)
     {
         dialogoIniciado = true;
 
         if (dialogoAtual >= dialogoMax){
-            LiberarMovimentoJogador();
+            if (liberarJogador) LiberarMovimentoJogador();
             dialogoFinalizado = true;
         }
         else if (Input.GetKeyUp(KeyCode.E)){
