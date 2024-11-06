@@ -110,7 +110,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_0
+      name: inimigo-verde-derrotado_0
       rect:
         serializedVersion: 2
         x: 3
@@ -131,7 +131,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_1
+      name: inimigo-verde-derrotado_1
       rect:
         serializedVersion: 2
         x: 50
@@ -152,7 +152,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_2
+      name: inimigo-verde-derrotado_2
       rect:
         serializedVersion: 2
         x: 118
@@ -173,7 +173,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_3
+      name: inimigo-verde-derrotado_3
       rect:
         serializedVersion: 2
         x: 194
@@ -194,7 +194,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_4
+      name: inimigo-verde-derrotado_4
       rect:
         serializedVersion: 2
         x: 264
@@ -215,7 +215,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_5
+      name: inimigo-verde-derrotado_5
       rect:
         serializedVersion: 2
         x: 334
@@ -236,7 +236,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_6
+      name: inimigo-verde-derrotado_6
       rect:
         serializedVersion: 2
         x: 395
@@ -257,7 +257,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_7
+      name: inimigo-verde-derrotado_7
       rect:
         serializedVersion: 2
         x: 448
@@ -278,7 +278,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_8
+      name: inimigo-verde-derrotado_8
       rect:
         serializedVersion: 2
         x: 519
@@ -299,7 +299,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_9
+      name: inimigo-verde-derrotado_9
       rect:
         serializedVersion: 2
         x: 592
@@ -320,7 +320,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_10
+      name: inimigo-verde-derrotado_10
       rect:
         serializedVersion: 2
         x: 664
@@ -341,7 +341,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_11
+      name: inimigo-verde-derrotado_11
       rect:
         serializedVersion: 2
         x: 737
@@ -362,7 +362,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_12
+      name: inimigo-verde-derrotado_12
       rect:
         serializedVersion: 2
         x: 808
@@ -383,7 +383,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-derrotado_13
+      name: inimigo-verde-derrotado_13
       rect:
         serializedVersion: 2
         x: 879
@@ -414,20 +414,20 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      inimigo-azul-derrotado_0: 1877524519
-      inimigo-azul-derrotado_1: 555030244
-      inimigo-azul-derrotado_10: -1477779510
-      inimigo-azul-derrotado_11: 1152324964
-      inimigo-azul-derrotado_12: 133653138
-      inimigo-azul-derrotado_13: -1531341130
-      inimigo-azul-derrotado_2: 1721060521
-      inimigo-azul-derrotado_3: -1555648247
-      inimigo-azul-derrotado_4: -1578969860
-      inimigo-azul-derrotado_5: 1542494419
-      inimigo-azul-derrotado_6: 1273943805
-      inimigo-azul-derrotado_7: -1333410038
-      inimigo-azul-derrotado_8: -117516468
-      inimigo-azul-derrotado_9: -1605309460
+      inimigo-verde-derrotado_0: 1877524519
+      inimigo-verde-derrotado_1: 555030244
+      inimigo-verde-derrotado_10: -1477779510
+      inimigo-verde-derrotado_11: 1152324964
+      inimigo-verde-derrotado_12: 133653138
+      inimigo-verde-derrotado_13: -1531341130
+      inimigo-verde-derrotado_2: 1721060521
+      inimigo-verde-derrotado_3: -1555648247
+      inimigo-verde-derrotado_4: -1578969860
+      inimigo-verde-derrotado_5: 1542494419
+      inimigo-verde-derrotado_6: 1273943805
+      inimigo-verde-derrotado_7: -1333410038
+      inimigo-verde-derrotado_8: -117516468
+      inimigo-verde-derrotado_9: -1605309460
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -110,7 +110,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: inimigo-azul-atacado_0
+      name: inimigo-vermelho-atacado_0
       rect:
         serializedVersion: 2
         x: 3
@@ -131,7 +131,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-atacado_1
+      name: inimigo-vermelho-atacado_1
       rect:
         serializedVersion: 2
         x: 56
@@ -152,7 +152,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-atacado_2
+      name: inimigo-vermelho-atacado_2
       rect:
         serializedVersion: 2
         x: 108
@@ -183,9 +183,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      inimigo-azul-atacado_0: -1439409429
-      inimigo-azul-atacado_1: 291438693
-      inimigo-azul-atacado_2: 1167376831
+      inimigo-vermelho-atacado_0: -1439409429
+      inimigo-vermelho-atacado_1: 291438693
+      inimigo-vermelho-atacado_2: 1167376831
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

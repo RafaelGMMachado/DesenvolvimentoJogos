@@ -110,7 +110,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: inimigo-azul-parado_0
+      name: inimigo-vermelho-parado_0
       rect:
         serializedVersion: 2
         x: 2
@@ -131,7 +131,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_1
+      name: inimigo-vermelho-parado_1
       rect:
         serializedVersion: 2
         x: 51
@@ -152,7 +152,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_2
+      name: inimigo-vermelho-parado_2
       rect:
         serializedVersion: 2
         x: 100
@@ -173,7 +173,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_3
+      name: inimigo-vermelho-parado_3
       rect:
         serializedVersion: 2
         x: 149
@@ -194,7 +194,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_4
+      name: inimigo-vermelho-parado_4
       rect:
         serializedVersion: 2
         x: 198
@@ -215,7 +215,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_5
+      name: inimigo-vermelho-parado_5
       rect:
         serializedVersion: 2
         x: 247
@@ -236,7 +236,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_6
+      name: inimigo-vermelho-parado_6
       rect:
         serializedVersion: 2
         x: 295
@@ -257,7 +257,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-parado_7
+      name: inimigo-vermelho-parado_7
       rect:
         serializedVersion: 2
         x: 342
@@ -288,14 +288,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      inimigo-azul-parado_0: -529191572
-      inimigo-azul-parado_1: 1740311597
-      inimigo-azul-parado_2: 725607346
-      inimigo-azul-parado_3: 255924413
-      inimigo-azul-parado_4: -1070628734
-      inimigo-azul-parado_5: 945233119
-      inimigo-azul-parado_6: -1790171547
-      inimigo-azul-parado_7: -1745666089
+      inimigo-vermelho-parado_0: -529191572
+      inimigo-vermelho-parado_1: 1740311597
+      inimigo-vermelho-parado_2: 725607346
+      inimigo-vermelho-parado_3: 255924413
+      inimigo-vermelho-parado_4: -1070628734
+      inimigo-vermelho-parado_5: 945233119
+      inimigo-vermelho-parado_6: -1790171547
+      inimigo-vermelho-parado_7: -1745666089
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
