@@ -110,7 +110,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: inimigo-azul-chutando_0
+      name: inimigo-vermelho-chutando_0
       rect:
         serializedVersion: 2
         x: 2
@@ -131,7 +131,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-chutando_1
+      name: inimigo-vermelho-chutando_1
       rect:
         serializedVersion: 2
         x: 42
@@ -152,7 +152,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-chutando_2
+      name: inimigo-vermelho-chutando_2
       rect:
         serializedVersion: 2
         x: 86
@@ -173,7 +173,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-chutando_3
+      name: inimigo-vermelho-chutando_3
       rect:
         serializedVersion: 2
         x: 161
@@ -194,7 +194,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-chutando_4
+      name: inimigo-vermelho-chutando_4
       rect:
         serializedVersion: 2
         x: 235
@@ -215,7 +215,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-chutando_5
+      name: inimigo-vermelho-chutando_5
       rect:
         serializedVersion: 2
         x: 307
@@ -236,7 +236,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-chutando_6
+      name: inimigo-vermelho-chutando_6
       rect:
         serializedVersion: 2
         x: 362
@@ -267,13 +267,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      inimigo-azul-chutando_0: 2060206604
-      inimigo-azul-chutando_1: 1030580609
-      inimigo-azul-chutando_2: -15493143
-      inimigo-azul-chutando_3: -1143226137
-      inimigo-azul-chutando_4: -1437824718
-      inimigo-azul-chutando_5: 231781088
-      inimigo-azul-chutando_6: 1875769905
+      inimigo-vermelho-chutando_0: 2060206604
+      inimigo-vermelho-chutando_1: 1030580609
+      inimigo-vermelho-chutando_2: -15493143
+      inimigo-vermelho-chutando_3: -1143226137
+      inimigo-vermelho-chutando_4: -1437824718
+      inimigo-vermelho-chutando_5: 231781088
+      inimigo-vermelho-chutando_6: 1875769905
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

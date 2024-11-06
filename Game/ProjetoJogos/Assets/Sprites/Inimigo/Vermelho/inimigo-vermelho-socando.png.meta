@@ -110,7 +110,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: inimigo-azul-socando_0
+      name: inimigo-vermelho-socando_0
       rect:
         serializedVersion: 2
         x: 4
@@ -131,7 +131,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-socando_1
+      name: inimigo-vermelho-socando_1
       rect:
         serializedVersion: 2
         x: 51
@@ -152,7 +152,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-socando_2
+      name: inimigo-vermelho-socando_2
       rect:
         serializedVersion: 2
         x: 122
@@ -173,7 +173,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: inimigo-azul-socando_3
+      name: inimigo-vermelho-socando_3
       rect:
         serializedVersion: 2
         x: 188
@@ -204,10 +204,10 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      inimigo-azul-socando_0: 40173739
-      inimigo-azul-socando_1: 551184093
-      inimigo-azul-socando_2: 1719407310
-      inimigo-azul-socando_3: -1234018788
+      inimigo-vermelho-socando_0: 40173739
+      inimigo-vermelho-socando_1: 551184093
+      inimigo-vermelho-socando_2: 1719407310
+      inimigo-vermelho-socando_3: -1234018788
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
